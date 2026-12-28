@@ -2,7 +2,7 @@
    a běží i bez signálu. Co jste si jednou prohlédli, zůstane v telefonu.
 
    Verzi zvyšte při každé změně index.html, jinak si prohlížeče nechají starou. */
-const VERZE  = 'dendro-v1';
+const VERZE  = 'dendro-v2';
 const SKRIN  = VERZE + '-skrin';   // samotná aplikace
 const OBSAH  = VERZE + '-obsah';   // data okruhů a fotografie
 
@@ -73,10 +73,20 @@ self.addEventListener('fetch', e => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  // otevření stránky (i s ?okruh=…) — offline vrátíme uloženou aplikaci
+  // otevření stránky (i s ?okruh=…) — offline vrátíme uloženou aplikaci.
+  // Povedené stažení rovnou obnoví uloženou kopii, takže offline verze
+  // nezestárne, ani když se zapomene zvýšit VERZE.
   if (req.mode === 'navigate') {
     e.respondWith(
-      fetch(req).catch(() => caches.match('./index.html', { ignoreSearch: true }))
+      fetch(req)
+        .then(r => {
+          if (r && r.ok) {
+            const kopie = r.clone();
+            caches.open(SKRIN).then(c => c.put('./index.html', kopie));
+          }
+          return r;
+        })
+        .catch(() => caches.match('./index.html', { ignoreSearch: true }))
     );
     return;
   }

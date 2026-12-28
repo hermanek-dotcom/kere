@@ -157,13 +157,18 @@ select{
 #rozcestnik .okruh{display:block;width:100%;text-align:left;background:var(--panel);
   border:1px solid var(--line);border-radius:14px;padding:18px 20px;color:inherit;
   font:inherit;cursor:pointer;transition:border-color .15s,transform .15s}
-#rozcestnik .okruh:hover{border-color:var(--akcent);transform:translateY(-2px)}
+#rozcestnik .okruh:hover{border-color:var(--accent);transform:translateY(-2px)}
 #rozcestnik .okruh b{display:block;font-size:17px;margin-bottom:6px}
-#rozcestnik .okruh .cim{color:var(--slabe);font-size:13px;line-height:1.45}
-#rozcestnik .okruh .kolik{margin-top:10px;font-size:12px;color:var(--slabe)}
+#rozcestnik .okruh .cim{color:var(--dim);font-size:13px;line-height:1.45}
+#rozcestnik .okruh .kolik{margin-top:10px;font-size:12px;color:var(--dim)}
 #rozcestnik .okruh .pruh{height:4px;border-radius:3px;background:var(--panel2);margin-top:10px;overflow:hidden}
-#rozcestnik .okruh .pruh i{display:block;height:100%;background:var(--akcent)}
+#rozcestnik .okruh .pruh i{display:block;height:100%;background:var(--accent)}
 .zpet{margin-bottom:14px}
+#doTelefonu{display:none;width:100%;margin-top:10px;font-size:14px}
+#doTelefonu[data-stav="lze"]{display:block}
+#doTelefonu[data-stav="bezi"]{display:block;pointer-events:none;opacity:.75}
+#doTelefonu[data-stav="hotovo"]{display:block;pointer-events:none;
+  border-color:var(--accent);color:var(--accent)}
 @media(max-width:700px){#rozcestnik .okruhy{grid-template-columns:1fr}}
 </style>
 </head>
@@ -251,11 +256,13 @@ select{
         </select>
       </div>
       <button class="big" id="start">Spustit</button>
+      <button class="ghost" id="doTelefonu"></button>
     </div>
     <div class="hint" style="margin-top:12px">
       Každý taxon má svůj termín dalšího opakování: po správné a rychlé odpovědi se odkládá
       víc, po chybě se vrací hned. Druhy stejného rodu nejdou za sebou a mezi nabídkami jsou
-      záměrně ty, se kterými se taxon plete.
+      záměrně ty, se kterými se taxon plete. Uložíte-li okruh do telefonu, projdete ho
+      i v terénu bez signálu.
     </div>
   </div>
 
@@ -468,6 +475,57 @@ if (D.zdroje && D.zdroje.length){
   sel.innerHTML = '<option value="">všechny pohledy</option>'
     + PORADI.filter(k => jsou.has(k))
             .map(k => `<option value="${k}">jen ${TYP_CZ[k]}</option>`).join('');
+})();
+
+/* „Uložit do telefonu": stáhne všechny fotografie okruhu do zásoby service
+   workeru, aby se dal okruh projít i bez signálu. Bez service workeru
+   (offline balíček, starý prohlížeč) se tlačítko vůbec neukáže. */
+(function(){
+  const tl = document.getElementById('doTelefonu');
+  if (!tl || !('caches' in window) || !('serviceWorker' in navigator)) return;
+  if (location.protocol.indexOf('http') !== 0) return;
+
+  const zaklad = 'okruh/' + encodeURIComponent(okruhId) + '/';
+  const soubory = [...new Set(D.taxony.flatMap(t => t.obr.map(o => o.s)))];
+  const adresy = soubory.map(s => zaklad + 'foto/' + s)
+               .concat(soubory.map(s => zaklad + 'nahled/' + s))
+               .concat([zaklad + 'data.json']);
+  const odhad = Math.round(soubory.length * 0.115) + ' MB';
+
+  function stav(jaky, text){ tl.dataset.stav = jaky; tl.textContent = text; }
+
+  /* je okruh už uložený? stačí se zeptat zásoby na pár fotek */
+  Promise.all(adresy.slice(0, 5).map(a => caches.match(a)))
+    .then(nalezene => {
+      if (nalezene.every(Boolean)) stav('hotovo', '✓ Okruh je uložený v telefonu');
+      else stav('lze', '⤓ Uložit do telefonu (≈ ' + odhad + ')');
+    })
+    .catch(() => {});
+
+  tl.addEventListener('click', () => {
+    stav('bezi', 'Ukládám… 0 %');
+    let hotovo = 0, chyb = 0;
+    const dalsi = (function(){
+      let i = 0;
+      return function(){
+        if (i >= adresy.length) return null;
+        const a = adresy[i++];
+        return fetch(a, {cache:'reload'})
+          .then(r => { if (!r || !r.ok) chyb++; })
+          .catch(() => { chyb++; })
+          .then(() => {
+            hotovo++;
+            stav('bezi', 'Ukládám… ' + Math.round(100*hotovo/adresy.length) + ' %');
+            return dalsi();
+          });
+      };
+    })();
+    /* čtyři stahování naráz — na mobilní síti rozumný kompromis */
+    Promise.all([dalsi(), dalsi(), dalsi(), dalsi()]).then(() => {
+      if (chyb) stav('lze', 'Nestáhlo se ' + chyb + ' souborů — zkusit znovu');
+      else stav('hotovo', '✓ Okruh je uložený v telefonu');
+    });
+  });
 })();
 document.getElementById('jinyOkruh').addEventListener('click', () => {
   location.href = location.pathname;
