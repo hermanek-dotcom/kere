@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12150f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Dendrologie — výuka poznávání dřevin</title>
+<style>
+:root{
+  --bg:#12150f; --panel:#1c211a; --panel2:#242a21; --line:#38402f;
+  --txt:#e8ece3; --dim:#a3ad96; --accent:#9ec45f; --accent2:#6f9b36;
+  --ok:#6fbf5a; --bad:#d9705f; --warn:#d6a74a;
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{
+  background:var(--bg); color:var(--txt);
+  font:16px/1.5 "Segoe UI",system-ui,-apple-system,sans-serif;
+  display:flex; flex-direction:column; align-items:center;
+}
+.wrap{width:100%; max-width:1080px; padding:20px 18px 48px;
+  padding-left:max(18px, env(safe-area-inset-left));
+  padding-right:max(18px, env(safe-area-inset-right))}
+h1{font-size:24px; margin:0 0 2px; font-weight:650; letter-spacing:.2px}
+h2{font-size:18px; margin:26px 0 10px; font-weight:600}
+.sub{color:var(--dim); font-size:13px; margin-bottom:22px}
+.card{background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:18px}
+.row{display:flex; gap:10px; flex-wrap:wrap; align-items:center}
+label.fld{display:block; font-size:12px; text-transform:uppercase; letter-spacing:.6px; color:var(--dim); margin:0 0 6px}
+.seg{display:flex; gap:6px; flex-wrap:wrap}
+.seg button{
+  background:var(--panel2); color:var(--txt); border:1px solid var(--line);
+  padding:8px 13px; border-radius:9px; cursor:pointer; font-size:14px;
+}
+.seg button:hover{border-color:var(--accent2)}
+.seg button[aria-pressed="true"]{background:var(--accent2); border-color:var(--accent); color:#0e1209; font-weight:600}
+select{
+  background:var(--panel2); color:var(--txt); border:1px solid var(--line);
+  padding:9px 11px; border-radius:9px; font-size:14px; min-width:200px;
+}
+.big{
+  background:var(--accent); color:#121607; border:0; padding:13px 26px;
+  border-radius:11px; font-size:16px; font-weight:650; cursor:pointer;
+}
+.big:hover{background:#b0d473}
+.ghost{background:transparent; color:var(--dim); border:1px solid var(--line);
+  padding:9px 16px; border-radius:9px; cursor:pointer; font-size:14px}
+.ghost:hover{color:var(--txt); border-color:var(--accent2)}
+.grid3{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px}
+
+/* --- dril --- */
+.hud{display:flex; justify-content:space-between; align-items:center; gap:14px; margin-bottom:12px; font-size:13px; color:var(--dim)}
+.bar{flex:1; height:5px; background:var(--panel2); border-radius:3px; overflow:hidden}
+.bar i{display:block; height:100%; background:var(--accent2); transition:width .25s}
+.stage{
+  background:#0b0d08; border:1px solid var(--line); border-radius:var(--radius);
+  height:min(52vh,460px); display:flex; align-items:center; justify-content:center; overflow:hidden;
+}
+.stage img{max-width:100%; max-height:100%; object-fit:contain; display:block}
+.opts{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:9px; margin-top:14px}
+.opt{
+  display:flex; gap:10px; align-items:center; text-align:left;
+  background:var(--panel); color:var(--txt); border:1px solid var(--line);
+  padding:12px 14px; border-radius:11px; cursor:pointer; font-size:15px; transition:.12s;
+}
+.opt:hover:not(:disabled){border-color:var(--accent); background:var(--panel2)}
+.opt:disabled{cursor:default}
+.opt .k{
+  flex:0 0 22px; height:22px; border-radius:6px; background:var(--panel2);
+  color:var(--dim); font-size:12px; display:grid; place-items:center; border:1px solid var(--line);
+}
+.opt .nm{font-style:italic}
+.opt .nm.cz{font-style:normal}
+.opt.ok{border-color:var(--ok); background:#1d2d1a}
+.opt.bad{border-color:var(--bad); background:#2d1c19}
+.fb{margin-top:14px; border-radius:var(--radius); border:1px solid var(--line); background:var(--panel); padding:16px}
+.fb.ok{border-left:4px solid var(--ok)}
+.fb.bad{border-left:4px solid var(--bad)}
+.fb h3{margin:0 0 2px; font-size:19px; font-style:italic; font-weight:650}
+.fb .czn{color:var(--dim); font-size:14px; margin-bottom:10px}
+.fb .tag{display:inline-block; font-size:11px; letter-spacing:.5px; text-transform:uppercase;
+  color:var(--dim); border:1px solid var(--line); border-radius:999px; padding:2px 9px; margin:0 6px 6px 0}
+.diag{margin:8px 0 0; padding:0 0 0 18px}
+.diag li{margin:3px 0; color:#d9e4c6}
+.etym{margin-top:10px; font-size:14px; color:var(--dim)}
+.etym b{color:var(--accent); font-weight:600}
+.thumbs{display:flex; gap:8px; margin-top:12px; flex-wrap:wrap}
+.thumbs figure{margin:0; width:120px}
+.thumbs img{width:120px; height:84px; object-fit:cover; border-radius:8px; border:1px solid var(--line); display:block; cursor:zoom-in}
+.thumbs figcaption{font-size:11px; color:var(--dim); margin-top:3px; text-align:center}
+.popis{margin-top:12px; font-size:13px; color:var(--dim); line-height:1.55;
+  max-height:0; overflow:hidden; transition:max-height .25s}
+.popis.open{max-height:460px; overflow:auto}
+.next{margin-top:14px; display:flex; gap:10px; align-items:center; flex-wrap:wrap}
+.hint{color:var(--dim); font-size:12px}
+
+/* --- souhrn --- */
+.stat{display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:12px; margin-bottom:18px}
+.stat div{background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px}
+.stat b{display:block; font-size:26px; font-weight:650; line-height:1.2}
+.stat span{font-size:12px; color:var(--dim); text-transform:uppercase; letter-spacing:.5px}
+.miss{display:flex; gap:12px; align-items:center; background:var(--panel); border:1px solid var(--line);
+  border-radius:12px; padding:10px; margin-bottom:8px}
+.miss img{width:92px; height:68px; object-fit:cover; border-radius:7px; flex:0 0 auto}
+.miss .t{font-style:italic; font-weight:600}
+.miss .w{color:var(--bad); font-size:13px}
+
+/* --- mapa zvládnutí --- */
+.mast{display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:8px}
+.mast div{background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:9px 11px}
+.mast .n{display:flex; justify-content:space-between; font-size:13px; margin-bottom:5px}
+.mast .n i{font-style:italic}
+.mast .n em{font-style:normal; color:var(--dim)}
+.mast .b{height:4px; background:var(--panel2); border-radius:2px; overflow:hidden}
+.mast .b i{display:block; height:100%}
+.lb{position:fixed; inset:0; background:#000e; display:none; place-items:center; z-index:50;
+  padding:16px; overflow:auto; -webkit-overflow-scrolling:touch; touch-action:pinch-zoom}
+.lb.on{display:grid}
+.lb img{max-width:100%; max-height:100%; border-radius:10px; cursor:zoom-in}
+.lb.zoom{place-items:start center}
+.lb.zoom img{max-width:none; max-height:none; width:230%; border-radius:0; cursor:zoom-out}
+.lbClose{position:fixed; top:calc(10px + env(safe-area-inset-top)); right:14px; z-index:51;
+  background:#0009; color:#fff; border:1px solid #fff4; border-radius:999px;
+  width:40px; height:40px; font-size:20px; line-height:1; cursor:pointer}
+.foot{color:var(--dim); font-size:12px; margin-top:28px; border-top:1px solid var(--line); padding-top:14px}
+@media(max-width:700px){
+  .wrap{padding:12px 12px calc(18px + env(safe-area-inset-bottom))}
+  h1{font-size:21px}
+  h2{font-size:17px; margin-top:22px}
+  .stage{height:46vh; border-radius:12px}
+  .opt{padding:14px 15px; font-size:16px}
+  .fb{padding:16px 14px}
+  .thumbs figure{width:calc(50% - 5px)}
+  .thumbs img{width:100%; height:110px}
+  .next{position:sticky; bottom:0; z-index:5; margin:14px -14px -16px;
+    padding:12px 14px calc(12px + env(safe-area-inset-bottom));
+    background:linear-gradient(180deg,#1c211acc,#1c211a 40%); border-top:1px solid var(--line)}
+  .next .big{flex:1; min-width:140px}
+  #start{position:sticky; bottom:calc(8px + env(safe-area-inset-bottom)); width:100%}
+  .stat{grid-template-columns:repeat(2,1fr)}
+  .mast{grid-template-columns:1fr}
+  .miss img{width:76px; height:58px}
+}
+/* na dotykových zařízeních nemá nápověda ke klávesnici smysl */
+@media(hover:none){ .hint{display:none} }
+
+/* ---------- rozcestník ---------- */
+#rozcestnik .okruhy{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));margin-top:4px}
+#rozcestnik .okruh{display:block;width:100%;text-align:left;background:var(--panel);
+  border:1px solid var(--line);border-radius:14px;padding:18px 20px;color:inherit;
+  font:inherit;cursor:pointer;transition:border-color .15s,transform .15s}
+#rozcestnik .okruh:hover{border-color:var(--akcent);transform:translateY(-2px)}
+#rozcestnik .okruh b{display:block;font-size:17px;margin-bottom:6px}
+#rozcestnik .okruh .cim{color:var(--slabe);font-size:13px;line-height:1.45}
+#rozcestnik .okruh .kolik{margin-top:10px;font-size:12px;color:var(--slabe)}
+#rozcestnik .okruh .pruh{height:4px;border-radius:3px;background:var(--panel2);margin-top:10px;overflow:hidden}
+#rozcestnik .okruh .pruh i{display:block;height:100%;background:var(--akcent)}
+.zpet{margin-bottom:14px}
+@media(max-width:700px){#rozcestnik .okruhy{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- ==================== ROZCESTNÍK ==================== -->
+<section id="rozcestnik" hidden>
+  <h1>Dendrologie — poznávání dřevin</h1>
+  <div class="sub">Podklady pro zkoušení z předmětu DEN · ČZA Mělník</div>
+  <div id="varovani" hidden style="background:#3a2a14;border:1px solid #6b5020;color:#f0d9a8;
+       border-radius:10px;padding:10px 14px;margin:16px 0;font-size:13px">
+    Tento prohlížeč neumožňuje uložit postup, takže plán opakování se po zavření stránky
+    ztratí. Pomůže otevřít stránku v jiném prohlížeči (Chrome, Edge, Firefox).
+  </div>
+  <h2>Tematické okruhy</h2>
+  <div class="okruhy" id="seznamOkruhu"></div>
+  <div class="foot">
+    Každý okruh má vlastní plán opakování. Postup se ukládá v tomto prohlížeči
+    a nepřenáší se mezi zařízeními.
+  </div>
+</section>
+
+<!-- ====================== MENU ====================== -->
+<section id="menu" hidden>
+  <div class="zpet"><button class="ghost" id="jinyOkruh">← Jiný okruh</button></div>
+  <h1 id="nadpis"></h1>
+  <div class="sub" id="lead"></div>
+
+  <div class="card">
+    <div class="row" style="gap:28px; align-items:flex-start">
+      <div>
+        <label class="fld">Typ cvičení</label>
+        <div class="seg" id="segMode">
+          <button data-v="foto" aria-pressed="true">Poznej podle fotky</button>
+          <button data-v="souboj">Rozlišovací souboje</button>
+          <button data-v="nazvy">Latina ↔ čeština</button>
+        </div>
+      </div>
+      <div>
+        <label class="fld">Odpovídám</label>
+        <div class="seg" id="segLang">
+          <button data-v="lat" aria-pressed="true">latinsky</button>
+          <button data-v="cz">česky</button>
+        </div>
+      </div>
+      <div>
+        <label class="fld">Možností</label>
+        <div class="seg" id="segOpts">
+          <button data-v="4" aria-pressed="true">4</button>
+          <button data-v="6">6</button>
+          <button data-v="8">8</button>
+        </div>
+      </div>
+      <div>
+        <label class="fld">Délka</label>
+        <div class="seg" id="segLen">
+          <button data-v="10">10</button>
+          <button data-v="20" aria-pressed="true">20</button>
+          <button data-v="40">40</button>
+        </div>
+      </div>
+      <div>
+        <label class="fld">Kultivary</label>
+        <div class="seg" id="segKult">
+          <button data-v="pod" aria-pressed="true">počítat pod druh</button>
+          <button data-v="zvlast">rozlišovat</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="row" style="margin-top:18px; gap:28px; align-items:flex-end">
+      <div>
+        <label class="fld">Rozsah</label>
+        <select id="scope"></select>
+      </div>
+      <div>
+        <label class="fld">Jaké fotografie</label>
+        <select id="imgType">
+          <option value="">všechny pohledy</option>
+          <option value="list">jen list</option>
+          <option value="kvet">jen květ</option>
+          <option value="plod">jen plod</option>
+          <option value="habitus">jen celá rostlina</option>
+        </select>
+      </div>
+      <button class="big" id="start">Spustit</button>
+    </div>
+    <div class="hint" style="margin-top:12px">
+      Každý taxon má svůj termín dalšího opakování: po správné a rychlé odpovědi se odkládá
+      víc, po chybě se vrací hned. Druhy stejného rodu nejdou za sebou a mezi nabídkami jsou
+      záměrně ty, se kterými se taxon plete.
+    </div>
+  </div>
+
+  <h2>Plán opakování</h2>
+  <div class="stat" id="plan"></div>
+
+  <h2>Zvládnutí podle rodů</h2>
+  <div class="mast" id="mast"></div>
+  <div class="row" style="margin-top:14px">
+    <button class="ghost" id="reset">Vymazat postup</button>
+  </div>
+
+  <div class="foot">
+    Zdroj dat: <span id="src"></span>
+  </div>
+</section>
+
+<!-- ====================== DRIL ====================== -->
+<section id="drill" hidden>
+  <div class="hud">
+    <span id="hudPos">1 / 20</span>
+    <div class="bar"><i id="hudBar" style="width:0"></i></div>
+    <span id="hudScore">0 správně</span>
+    <button class="ghost" id="quit" style="padding:5px 12px">Ukončit</button>
+  </div>
+  <div class="stage" id="stage"></div>
+  <div class="opts" id="opts"></div>
+  <div id="fbWrap"></div>
+</section>
+
+<!-- ====================== SOUHRN ====================== -->
+<section id="done" hidden>
+  <h1>Hotovo</h1>
+  <div class="sub" id="doneSub"></div>
+  <div class="stat" id="doneStat"></div>
+  <div id="doneMiss"></div>
+  <div class="row" style="margin-top:20px">
+    <button class="big" id="again">Další kolo</button>
+    <button class="ghost" id="toMenu">Zpět na výběr</button>
+  </div>
+</section>
+
+</div>
+<div class="lb" id="lb"><button class="lbClose" id="lbZavrit" aria-label="Zavřít">×</button><img alt=""></div>
+
+<script>
+window.spustAplikaci = function(D, okruhId){
+"use strict";
+/* Fotografie se stahují po jedné, až když jsou potřeba. Otázka ukazuje velkou
+   verzi, zpětná vazba malé náhledy — to je většina úspory přenesených dat.
+   V jednosouborové verzi pro offline jsou obě velikosti vložené v window.IMGS. */
+const IMG = 'okruh/' + okruhId + '/foto/';
+const NAHLED = 'okruh/' + okruhId + '/nahled/';
+const imgSrc = f => (window.IMGS && window.IMGS[f]) ? window.IMGS[f] : IMG + f;
+const nahledSrc = f => window.IMGS ? imgSrc(f) : NAHLED + f;
+const TYP_CZ = {habitus:'celá rostlina', vetev:'větévka', list:'list', 'list-lic':'líc listu',
+  'list-rub':'rub listu', 'list-lic-rub':'líc a rub', kvet:'květ', plod:'plod',
+  stanoviste:'stanoviště', vysadba:'výsadba', srovnani:'srovnání', poskozeni:'poškození',
+  screenshot:'snímek obrazovky', mapa:'mapa rozšíření', kresba:'kresba', neurceno:'neurčeno'};
+
+/* ---------- index ---------- */
+const byId = {};
+D.taxony.forEach(t => { byId[t.id] = t; t.kvizObr = t.obr.filter(o => o.q); });
+const zamMap = {};
+D.zameny.forEach(z => {
+  (zamMap[z.a] = zamMap[z.a] || []).push({id:z.b, r:z.rozdil});
+  (zamMap[z.b] = zamMap[z.b] || []).push({id:z.a, r:z.rozdil});
+});
+const rody = [...new Set(D.taxony.map(t => t.rod))].sort();
+
+/* ---------- postup v localStorage ---------- */
+const KEY = 'kere-postup-v2:' + okruhId;
+let P = {};
+try { P = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch(e) { P = {}; }
+const rec = id => P[id] || (P[id] = {n:0, ok:0, streak:0, last:0, ef:2.5, int:0, rep:0, due:0});
+let ulozeniFunguje = true;
+const save = () => {
+  try { localStorage.setItem(KEY, JSON.stringify(P)); }
+  catch(e){ if (ulozeniFunguje){ ulozeniFunguje = false; varovaniUlozeni(); } }
+};
+function varovaniUlozeni(){
+  const el = document.getElementById('varovani');
+  if (el) el.hidden = false;
+}
+try { localStorage.setItem(KEY + '-test', '1'); localStorage.removeItem(KEY + '-test'); }
+catch(e){ ulozeniFunguje = false; }
+/* zvládnutí 0..1 – váží posledních výsledků přes sérii správných odpovědí */
+function mastery(id){
+  const r = P[id]; if (!r || !r.n) return 0;
+  return Math.min(1, (r.ok / r.n) * Math.min(1, (r.streak + 1) / 4));
+}
+
+/* ---------- plánované opakování (SM-2) ----------
+   Známka se odvodí z výsledku a z doby odpovědi: pomalá správná odpověď
+   posune termín méně než rychlá, protože plynulost je součást zvládnutí.      */
+const DEN = 864e5;
+function znamka(spravne, ms){
+  if (!spravne) return 1;
+  if (ms > 8000) return 3;
+  if (ms > 3000) return 4;
+  return 5;
+}
+function naplanuj(r, g){
+  if (g < 3){                       // chyba – vrací se ještě dnes
+    r.rep = 0; r.int = 0;
+    r.due = Date.now();            // vrací se v dalším kole, ne v tomhle
+  } else {
+    r.rep = (r.rep || 0) + 1;
+    r.int = r.rep === 1 ? 1 : r.rep === 2 ? 3 : Math.round((r.int || 1) * (r.ef || 2.5));
+    r.ef = Math.max(1.3, (r.ef || 2.5) + (0.1 - (5 - g) * (0.08 + (5 - g) * 0.02)));
+    r.due = Date.now() + r.int * DEN;
+  }
+  return r.int;
+}
+const jeNaRade = t => { const r = P[t.id]; return r && r.n && (r.due || 0) <= Date.now(); };
+const jeNovy   = t => { const r = P[t.id]; return !r || !r.n; };
+function plan(){
+  const v = odpovedi();
+  const zitra = Date.now() + DEN;
+  return {
+    dnes:  v.filter(jeNaRade).length,
+    nove:  v.filter(jeNovy).length,
+    zitra: v.filter(t => { const r = P[t.id];
+             return r && r.n && r.due > Date.now() && r.due <= zitra; }).length,
+  };
+}
+function lhuta(d){
+  if (!d) return 'ještě dnes';
+  if (d === 1) return 'zítra';
+  if (d < 5) return 'za ' + d + ' dny';
+  if (d < 365) return 'za ' + d + ' dní';
+  return 'za ' + Math.round(d / 30) + ' měsíců';
+}
+
+/* ---------- nastavení ---------- */
+const S = {mode:'foto', lang:'lat', opts:4, len:20, scope:'!dnes', imgType:'', kult:'pod'};
+
+/* kultivar -> mateřský druh (podle shody začátku latinského jména) */
+const rodic = {};
+D.taxony.forEach(t => {
+  if (t.uroven === 'druh') return;
+  const p = D.taxony.find(x => x.uroven === 'druh' && x.id !== t.id
+            && t.lat.indexOf(x.lat + ' ') === 0);
+  if (p) rodic[t.id] = p.id;
+});
+/* taxon, který se v cvičení nabízí jako odpověď */
+function cil(t){
+  return (S.kult === 'pod' && rodic[t.id]) ? byId[rodic[t.id]] : t;
+}
+function seg(elId, key, cast){
+  const el = document.getElementById(elId);
+  el.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    [...el.children].forEach(x => x.setAttribute('aria-pressed', x === b));
+    S[key] = cast ? cast(b.dataset.v) : b.dataset.v;
+    if (key === 'mode') syncMode();
+    if (key === 'kult') drawMast();
+  });
+}
+seg('segMode','mode'); seg('segLang','lang');
+seg('segOpts','opts', Number); seg('segLen','len', Number); seg('segKult','kult');
+
+const scopeSel = document.getElementById('scope');
+function buildScope(){
+  const vse = odpovedi();
+  const pl = plan();
+  scopeSel.innerHTML =
+      `<option value="!dnes">dnešní opakování (${pl.dnes} + ${pl.nove} nových)</option>`
+    + `<option value="*">všech ${vse.length} taxonů</option>`
+    + '<option value="!slabe">jen to, co mi nejde</option>'
+    + '<option value="!nove">jen dosud neviděné</option>'
+    + rody.map(r => {
+        const n = vse.filter(t => t.rod === r).length;
+        return n ? `<option value="${r}">rod ${r} (${n})</option>` : '';
+      }).join('');
+  scopeSel.value = [...scopeSel.options].some(o => o.value === S.scope) ? S.scope : '*';
+  S.scope = scopeSel.value;
+}
+scopeSel.addEventListener('change', () => S.scope = scopeSel.value);
+document.getElementById('imgType').addEventListener('change', e => S.imgType = e.target.value);
+function syncMode(){
+  const off = S.mode !== 'foto';
+  document.getElementById('imgType').disabled = off;
+  document.getElementById('segOpts').style.opacity = S.mode === 'souboj' ? .4 : 1;
+}
+document.getElementById('src').textContent = D.zdroj;
+document.getElementById('nadpis').textContent = D.nazev;
+document.getElementById('jinyOkruh').addEventListener('click', () => {
+  location.href = location.pathname;
+});
+
+/* ---------- mapa zvládnutí ---------- */
+const POCET_FOTO = new Set([].concat(...D.taxony.map(t => t.obr.map(o => o.s)))).size;
+function drawMast(){
+  buildScope();
+  document.getElementById('lead').textContent =
+    `${odpovedi().length} taxonů v nabídce · ${POCET_FOTO} fotografií · ČZA Mělník`;
+  try { localStorage.setItem('kere-zvladnuti:' + okruhId,
+        JSON.stringify({hotovo: odpovedi().length - plan().nove, z: odpovedi().length})); } catch(e){}
+  const pl = plan();
+  const hotovo = odpovedi().length - pl.nove;
+  document.getElementById('plan').innerHTML =
+      `<div><b style="color:${pl.dnes ? 'var(--accent)' : 'var(--dim)'}">${pl.dnes}</b>`
+    + `<span>k opakování dnes</span></div>`
+    + `<div><b>${pl.nove}</b><span>dosud neviděných</span></div>`
+    + `<div><b>${pl.zitra}</b><span>do 24 hodin</span></div>`
+    + `<div><b>${hotovo}</b><span>rozpracovaných</span></div>`;
+  const el = document.getElementById('mast');
+  el.innerHTML = rody.map(r => {
+    const ts = odpovedi().filter(t => t.rod === r);
+    if (!ts.length) return '';
+    const m = ts.reduce((a,t) => a + mastery(t.id), 0) / ts.length;
+    const seen = ts.filter(t => P[t.id] && P[t.id].n).length;
+    const col = m > .75 ? 'var(--ok)' : m > .4 ? 'var(--warn)' : m > 0 ? 'var(--bad)' : 'var(--line)';
+    return `<div><div class="n"><i>${r}</i><em>${seen}/${ts.length}</em></div>
+      <div class="b"><i style="width:${Math.round(m*100)}%;background:${col}"></i></div></div>`;
+  }).join('');
+}
+drawMast();
+document.getElementById('reset').addEventListener('click', () => {
+  if (!confirm('Opravdu vymazat uložený postup?')) return;
+  P = {}; save(); drawMast();
+});
+
+/* ---------- pomocné ---------- */
+const rnd = n => Math.floor(Math.random() * n);
+const pick = a => a[rnd(a.length)];
+function shuffle(a){ a = a.slice(); for (let i=a.length-1;i>0;i--){ const j=rnd(i+1); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+const jmeno = t => S.lang === 'cz' ? (t.cz || t.lat) : t.lat;
+
+/* taxony, které se mohou objevit jako odpověď */
+function odpovedi(){
+  return D.taxony.filter(t => !(S.kult === 'pod' && rodic[t.id]));
+}
+function bazen(){
+  let p = odpovedi();
+  if (S.scope === '!dnes')       p = p.filter(t => jeNaRade(t) || jeNovy(t));
+  else if (S.scope === '!slabe') p = p.filter(t => mastery(t.id) < .6);
+  else if (S.scope === '!nove')  p = p.filter(t => jeNovy(t));
+  else if (S.scope !== '*')      p = p.filter(t => t.rod === S.scope);
+  if (!p.length) p = odpovedi();
+  if (S.mode === 'foto') {
+    const q = p.filter(t => fotky(t).length);
+    p = q.length ? q : odpovedi().filter(t => fotky(t).length);
+  }
+  return p;
+}
+/* fotografie taxonu; při slučování i fotografie jeho kultivarů */
+function fotky(t){
+  let zdroje = [t];
+  if (S.kult === 'pod')
+    zdroje = zdroje.concat(D.taxony.filter(x => rodic[x.id] === t.id));
+  let o = [];
+  zdroje.forEach(z => z.kvizObr.forEach(x => o.push({s:x.s, t:x.t, z:z.id})));
+  if (S.imgType === 'list') o = o.filter(x => x.t.startsWith('list'));
+  else if (S.imgType)       o = o.filter(x => x.t === S.imgType);
+  return o;
+}
+
+/* váha: po termínu > hůř zvládnuté > dlouho neviděné */
+function vaha(t){
+  const r = P[t.id];
+  let w = 1 + (1 - mastery(t.id)) * 3;
+  if (!r || !r.n) w += 1.5;
+  if (r && r.last && Date.now() - r.last > 36e5) w += .7;
+  if (r && r.n && r.due && r.due <= Date.now())      // po termínu opakování
+    w += 3 + Math.min(5, (Date.now() - r.due) / DEN);
+  return w;
+}
+function vazenyVyber(pool, krom, pouzite){
+  let c = pool.filter(t => !pouzite || !pouzite.has(t.id));
+  if (!c.length) c = pool;
+  const d = c.filter(t => !krom || t.rod !== krom.rod);
+  const p = d.length ? d : c;
+  const ws = p.map(vaha); const sum = ws.reduce((a,b) => a+b, 0);
+  let x = Math.random() * sum;
+  for (let i=0;i<p.length;i++){ x -= ws[i]; if (x <= 0) return p[i]; }
+  return p[p.length-1];
+}
+/* nabídky: nejdřív záměnové dvojice, pak stejný rod, pak zbytek */
+function nabidky(spravny, pool, n){
+  const vse = odpovedi();
+  const out = [spravny];
+  const add = t => { if (t && !out.some(o => o.id === t.id)) out.push(t); };
+  const lze = t => vse.indexOf(t) >= 0;
+  shuffle((zamMap[spravny.id] || [])).forEach(z => {
+    const t = byId[z.id]; if (out.length < n && t && lze(t)) add(t);
+  });
+  shuffle(vse.filter(t => t.rod === spravny.rod && t.id !== spravny.id))
+    .forEach(t => { if (out.length < n) add(t); });
+  shuffle(vse.filter(t => t.celed === spravny.celed))
+    .forEach(t => { if (out.length < n) add(t); });
+  shuffle(vse).forEach(t => { if (out.length < n) add(t); });
+  return shuffle(out.slice(0, n));
+}
+
+/* ---------- běh kola ---------- */
+let Q = null, i = 0, skore = 0, chyby = [], casy = [], t0 = 0, cekaNaDalsi = false;
+
+function postav(){
+  const pool = bazen();
+  const ot = [];
+  let minuly = null;
+  const pouzite = new Set();
+  /* v dnešním opakování je kolo nejvýš tak dlouhé, kolik je položek k procvičení */
+  const delka = S.scope === '!dnes' && S.mode !== 'souboj'
+    ? Math.min(S.len, pool.length) : S.len;
+  for (let k=0; k<delka; k++){
+    if (S.mode === 'souboj'){
+      const zz = pick(D.zameny);
+      const a = byId[zz.a], b = byId[zz.b];
+      const spr = Math.random() < .5 ? a : b;
+      const fs = fotkyAny(spr);
+      if (!fs.length){ k--; continue; }
+      const o = pick(fs);
+      ot.push({t:spr, obr:o, zdroj:o.z || spr.id, opts:shuffle([a,b]), rozdil:zz.rozdil});
+      minuly = spr;
+    } else {
+      const t = vazenyVyber(pool, minuly, pouzite); minuly = t; pouzite.add(t.id);
+      if (S.mode === 'nazvy') ot.push({t, obr:null, zdroj:t.id, opts:nabidky(t, pool, S.opts)});
+      else {
+        const fs = fotky(t); if (!fs.length){ k--; continue; }
+        const o = pick(fs);
+        ot.push({t, obr:o, zdroj:o.z || t.id, opts:nabidky(t, pool, S.opts)});
+      }
+    }
+  }
+  return ot;
+}
+const fotkyAny = t => t.kvizObr.length ? t.kvizObr : t.obr;
+
+/* první ~230 znaků popisu bez úvodního názvu – náhrada, když taxon nemá znaky s "!" */
+function vytah(popis){
+  let s = String(popis || '').replace(/^[^;/|]{0,70}?\s[–—]\s[^;/|]{0,70}?\s*[/;]\s*/, '');
+  s = s.replace(/\s*[|/]\s*/g, ' ').trim();
+  if (s.length > 230) s = s.slice(0, 230).replace(/[\s,;]+\S*$/, '') + ' …';
+  return s;
+}
+
+function start(){
+  Q = postav(); i = 0; skore = 0; chyby = []; casy = [];
+  document.getElementById('menu').hidden = true;
+  document.getElementById('done').hidden = true;
+  document.getElementById('drill').hidden = false;
+  otazka();
+}
+function otazka(){
+  cekaNaDalsi = false;
+  const q = Q[i];
+  document.getElementById('hudPos').textContent = (i+1) + ' / ' + Q.length;
+  document.getElementById('hudBar').style.width = (i / Q.length * 100) + '%';
+  document.getElementById('hudScore').textContent = skore + ' správně';
+  document.getElementById('fbWrap').innerHTML = '';
+
+  const st = document.getElementById('stage');
+  if (q.obr){
+    st.style.display = 'flex';
+    st.innerHTML = '<img alt="fotografie keře" src="' + imgSrc(q.obr.s) + '">';
+    st.firstChild.style.cursor = 'zoom-in';
+    st.firstChild.addEventListener('click', () => lightbox(imgSrc(q.obr.s)));
+  } else {
+    st.style.display = 'flex';
+    st.innerHTML = '<div style="text-align:center;padding:20px">'
+      + '<div style="font-size:12px;letter-spacing:.8px;text-transform:uppercase;color:var(--dim);margin-bottom:10px">'
+      + (S.lang === 'cz' ? 'latinský název' : 'český název') + '</div>'
+      + '<div style="font-size:30px;font-weight:650;' + (S.lang === 'cz' ? 'font-style:italic' : '') + '">'
+      + (S.lang === 'cz' ? q.t.lat : (q.t.cz || q.t.lat)) + '</div></div>';
+  }
+
+  const ob = document.getElementById('opts');
+  ob.innerHTML = q.opts.map((t,n) =>
+    `<button class="opt" data-id="${t.id}"><span class="k">${n+1}</span>`
+    + `<span class="nm ${S.lang==='cz'?'cz':''}">${jmeno(t)}</span></button>`).join('');
+  [...ob.children].forEach(b => b.addEventListener('click', () => odpoved(b.dataset.id)));
+  t0 = performance.now();
+}
+
+function odpoved(id){
+  if (cekaNaDalsi) return;
+  cekaNaDalsi = true;
+  const q = Q[i], spravne = id === q.t.id;
+  const ms = performance.now() - t0;
+  casy.push(ms);
+
+  const r = rec(q.t.id);
+  r.n++; r.last = Date.now();
+  if (spravne){ r.ok++; r.streak++; skore++; } else { r.streak = 0; chyby.push({q, zvoleno:id}); }
+  q.dni = naplanuj(r, znamka(spravne, ms));
+  save();
+
+  [...document.getElementById('opts').children].forEach(b => {
+    b.disabled = true;
+    if (b.dataset.id === q.t.id) b.classList.add('ok');
+    else if (b.dataset.id === id) b.classList.add('bad');
+  });
+  zpetnaVazba(q, spravne, id);
+  document.getElementById('hudScore').textContent = skore + ' správně';
+}
+
+function zpetnaVazba(q, spravne, zvoleno){
+  const t = q.t;
+  const zdroj = byId[q.zdroj] || t;
+  let vsechny = t.obr.slice();
+  if (S.kult === 'pod')
+    D.taxony.filter(x => rodic[x.id] === t.id).forEach(x => vsechny = vsechny.concat(x.obr));
+  const jine = vsechny.filter(o => !q.obr || o.s !== q.obr.s).slice(0, 6);
+  const zam = (zamMap[t.id] || []).find(z => z.id === zvoleno);
+  const h = [];
+  h.push(`<div class="fb ${spravne ? 'ok' : 'bad'}">`);
+  h.push(`<h3>${t.lat}</h3><div class="czn">${t.cz || ''} · ${t.celed}`
+    + (t.uroven !== 'druh' ? ` · ${t.uroven}` : '') + `</div>`);
+  if (q.obr) h.push(`<span class="tag">${TYP_CZ[q.obr.t] || q.obr.t}</span>`);
+  if (zdroj.id !== t.id)
+    h.push(`<span class="tag" style="border-color:var(--accent2);color:var(--accent)">`
+      + `na snímku: ${zdroj.lat}</span>`);
+  if (q.dni !== undefined)
+    h.push(`<span class="tag" title="termín dalšího opakování">`
+      + `znovu ${lhuta(q.dni)}</span>`);
+  if (!spravne && zam)
+    h.push(`<div style="margin:4px 0 8px;color:var(--bad);font-size:14px">`
+      + `Tohle je klasická záměna. ${zam.r}</div>`);
+  if (q.rozdil && spravne)
+    h.push(`<div style="margin:4px 0 8px;font-size:14px;color:var(--dim)">${q.rozdil}</div>`);
+  const znaky = (t.diag && t.diag.length) ? t.diag
+              : (zdroj.diag && zdroj.diag.length) ? zdroj.diag : null;
+  if (znaky)
+    h.push(`<div style="font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--dim);margin-top:10px">`
+      + `Poznávací znaky</div><ul class="diag">` + znaky.map(d => `<li>${d}</li>`).join('') + `</ul>`);
+  else
+    h.push(`<div style="font-size:12px;letter-spacing:.6px;text-transform:uppercase;color:var(--dim);margin-top:10px">`
+      + `Z popisu</div><div style="margin-top:4px;color:#d9e4c6;font-size:14px">`
+      + vytah(t.popis) + `</div>`);
+  if (t.etym) h.push(`<div class="etym"><b>Název:</b> ${t.etym}</div>`);
+  if (jine.length){
+    h.push(`<div class="thumbs">` + jine.map(o =>
+      `<figure><img loading="lazy" data-s="${o.s}" src="${nahledSrc(o.s)}" alt=""><figcaption>${TYP_CZ[o.t] || o.t}</figcaption></figure>`
+    ).join('') + `</div>`);
+  }
+  h.push(`<div class="popis" id="pp">${t.popis}</div>`);
+  h.push(`<div class="next"><button class="big" id="nx">`
+    + (i + 1 < Q.length ? 'Další →' : 'Vyhodnotit') + `</button>`
+    + `<button class="ghost" id="viceBtn">Celý popis</button>`
+    + `<span class="hint">Enter / mezerník = další, 1–8 = odpověď</span></div>`);
+  h.push(`</div>`);
+  document.getElementById('fbWrap').innerHTML = h.join('');
+  document.getElementById('nx').addEventListener('click', dal);
+  document.getElementById('viceBtn').addEventListener('click', e => {
+    const p = document.getElementById('pp'); p.classList.toggle('open');
+    e.target.textContent = p.classList.contains('open') ? 'Skrýt popis' : 'Celý popis';
+  });
+  document.querySelectorAll('.thumbs img').forEach(im =>
+    im.addEventListener('click', () => lightbox(imgSrc(im.dataset.s))));
+  document.getElementById('nx').focus();
+}
+
+function dal(){
+  i++;
+  if (i >= Q.length) souhrn(); else otazka();
+}
+
+function souhrn(){
+  document.getElementById('drill').hidden = true;
+  document.getElementById('done').hidden = false;
+  const med = casy.slice().sort((a,b) => a-b)[Math.floor(casy.length/2)] || 0;
+  const pct = Math.round(skore / Q.length * 100);
+  document.getElementById('doneSub').textContent =
+    pct >= 90 ? 'Tohle už sedí. Zkuste přidat možnosti nebo zúžit na samotné listy.'
+    : pct >= 60 ? 'Slušné. Chyby níž stojí za druhé kolo.'
+    : 'Začátek je takhle normální — projděte si chyby a dejte další kolo.';
+  document.getElementById('doneStat').innerHTML =
+     `<div><b>${skore}/${Q.length}</b><span>správně</span></div>`
+   + `<div><b>${pct} %</b><span>úspěšnost</span></div>`
+   + `<div><b>${(med/1000).toFixed(1).replace('.', ',')} s</b><span>medián odpovědi</span></div>`
+   + `<div><b>${chyby.length}</b><span>k zopakování</span></div>`;
+  document.getElementById('doneMiss').innerHTML = chyby.length
+    ? '<h2>Co se nepovedlo</h2>' + chyby.map(c =>
+        `<div class="miss">`
+        + (c.q.obr ? `<img loading="lazy" src="${nahledSrc(c.q.obr.s)}" alt="">` : '')
+        + `<div><div class="t">${c.q.t.lat}</div>`
+        + `<div style="font-size:13px;color:var(--dim)">${c.q.t.cz || ''}</div>`
+        + `<div class="w">vaše odpověď: ${byId[c.zvoleno] ? byId[c.zvoleno].lat : '—'}</div></div></div>`
+      ).join('')
+    : '<h2>Bez chyby</h2>';
+  drawMast();
+}
+
+function lightbox(src){
+  const lb = document.getElementById('lb');
+  lb.querySelector('img').src = src;
+  lb.classList.add('on'); lb.classList.remove('zoom');
+  lb.scrollTop = 0;
+}
+function zavriLightbox(){
+  const lb = document.getElementById('lb');
+  lb.classList.remove('on', 'zoom');
+}
+document.getElementById('lb').addEventListener('click', e => {
+  const lb = e.currentTarget;
+  if (e.target.tagName === 'IMG'){        // ťuknutí do fotky = přiblížit/oddálit
+    const zvetsit = !lb.classList.contains('zoom');
+    lb.classList.toggle('zoom', zvetsit);
+    if (zvetsit){
+      lb.scrollLeft = (lb.scrollWidth - lb.clientWidth) / 2;
+      lb.scrollTop = 0;
+    }
+  } else zavriLightbox();
+});
+document.getElementById('lbZavrit').addEventListener('click', zavriLightbox);
+
+/* ---------- ovládání ---------- */
+document.getElementById('start').addEventListener('click', start);
+document.getElementById('again').addEventListener('click', start);
+document.getElementById('toMenu').addEventListener('click', doMenu);
+document.getElementById('quit').addEventListener('click', () => {
+  if (i > 0 || cekaNaDalsi){ Q = Q.slice(0, i + (cekaNaDalsi ? 1 : 0)); souhrn(); }
+  else doMenu();
+});
+function doMenu(){
+  document.getElementById('drill').hidden = true;
+  document.getElementById('done').hidden = true;
+  document.getElementById('menu').hidden = false;
+  drawMast();
+}
+/* tah prstem doleva posune na další otázku (až po odpovědi) */
+(function(){
+  let x0 = null, y0 = null;
+  const d = document.getElementById('drill');
+  d.addEventListener('touchstart', e => {
+    if (e.touches.length !== 1) { x0 = null; return; }
+    x0 = e.touches[0].clientX; y0 = e.touches[0].clientY;
+  }, {passive:true});
+  d.addEventListener('touchend', e => {
+    if (x0 === null || !cekaNaDalsi) return;
+    const t = e.changedTouches[0];
+    const dx = t.clientX - x0, dy = t.clientY - y0;
+    if (dx < -70 && Math.abs(dy) < 50) dal();
+    x0 = null;
+  }, {passive:true});
+})();
+document.addEventListener('keydown', e => {
+  const lb = document.getElementById('lb');
+  if (lb.classList.contains('on')){
+    if (e.key === 'Escape') zavriLightbox();
+    return;
+  }
+  if (document.getElementById('drill').hidden) return;
+  if (e.key === 'Escape'){ doMenu(); return; }
+  if (cekaNaDalsi){
+    if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); dal(); }
+    return;
+  }
+  const n = parseInt(e.key, 10);
+  if (n >= 1 && n <= 8){
+    const b = document.getElementById('opts').children[n-1];
+    if (b) b.click();
+  }
+});
+syncMode();
+if (!ulozeniFunguje) varovaniUlozeni();
+document.getElementById('menu').hidden = false;
+};
+
+/* ------------------------------------------------------------------ zavaděč
+   Bez ?okruh=... se ukáže rozcestník; s ním se stáhne jen ten jeden okruh.
+   Přepínání okruhů jde přes znovunačtení stránky, aby aplikace vždy
+   startovala z čistého stavu.                                              */
+(function(){
+"use strict";
+const kam = new URLSearchParams(location.search).get('okruh');
+
+function chyba(text){
+  document.querySelector('.wrap').innerHTML =
+    '<h1>Nepovedlo se načíst data</h1><div class="sub">' + text + '</div>'
+    + '<div class="row" style="margin-top:18px"><a class="big" href="' + location.pathname
+    + '" style="text-decoration:none">Zpět na výběr okruhu</a></div>';
+}
+
+function zvladnuti(id){
+  try {
+    const s = JSON.parse(localStorage.getItem('kere-zvladnuti:' + id) || 'null');
+    return s && s.z ? s : null;
+  } catch(e){ return null; }
+}
+
+function rozcestnik(){
+  const sek = document.getElementById('rozcestnik');
+  sek.hidden = false;
+  try { localStorage.setItem('t', '1'); localStorage.removeItem('t'); }
+  catch(e){ document.getElementById('varovani').hidden = false; }
+  fetch('okruhy.json', {cache:'no-cache'}).then(r => r.json()).then(list => {
+    document.getElementById('seznamOkruhu').innerHTML = list.map(o => {
+      const z = zvladnuti(o.id);
+      const pruh = z ? `<div class="pruh"><i style="width:${Math.round(100*z.hotovo/z.z)}%"></i></div>
+           <div class="kolik">rozpracováno ${z.hotovo} z ${z.z}</div>` : '';
+      return `<button class="okruh" data-id="${o.id}">
+          <b>${o.nazev}</b>
+          <span class="cim">${o.popis || ''}</span>
+          <div class="kolik">${o.taxonu} taxonů · ${o.fotek} fotografií</div>
+          ${pruh}
+        </button>`;
+    }).join('');
+    document.getElementById('seznamOkruhu').addEventListener('click', e => {
+      const b = e.target.closest('.okruh'); if (!b) return;
+      location.search = '?okruh=' + encodeURIComponent(b.dataset.id);
+    });
+  }).catch(() => chyba('Soubor okruhy.json se nepodařilo stáhnout.'));
+}
+
+if (!kam){ rozcestnik(); }
+else {
+  fetch('okruh/' + encodeURIComponent(kam) + '/data.json', {cache:'no-cache'})
+    .then(r => { if (!r.ok) throw 0; return r.json(); })
+    .then(D => window.spustAplikaci(D, kam))
+    .catch(() => chyba('Okruh „' + kam + '" se nepodařilo načíst.'));
+}
+})();
+</script>
+</body>
+</html>

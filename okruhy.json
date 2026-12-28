@@ -1,0 +1,18 @@
+[
+ {
+  "id": "stalezelene-kere",
+  "nazev": "Stálezelené keře listnaté",
+  "popis": "Bobkovišně, pěnišníky, dřišťály, skalníky, vřesovištní rostliny a jehličnaté keře.",
+  "taxonu": 55,
+  "fotek": 152,
+  "poradi": 1
+ },
+ {
+  "id": "opadave-kere-plody-liany",
+  "nazev": "Opadavé keře s ozdobnými plody a liány",
+  "popis": "Dřišťály, skalníky, brsleny, pámelníky, škumpy a popínavé dřeviny.",
+  "taxonu": 66,
+  "fotek": 149,
+  "poradi": 2
+ }
+]

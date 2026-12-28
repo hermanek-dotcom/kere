@@ -1,0 +1,1872 @@
+[
+ {
+  "soubor": "cotoneaster-dammeri_01.jpg",
+  "poradi": 1,
+  "snimek": 2,
+  "zdroj_v_pptx": "image1.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "cotoneaster-dammeri"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cotoneaster-dammeri_02.jpg",
+  "poradi": 2,
+  "snimek": 2,
+  "zdroj_v_pptx": "image2.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "cotoneaster-dammeri"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cotoneaster-dammeri_03.jpg",
+  "poradi": 3,
+  "snimek": 2,
+  "zdroj_v_pptx": "image3.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "cotoneaster-dammeri"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cotoneaster-dammeri_04.jpg",
+  "poradi": 4,
+  "snimek": 3,
+  "zdroj_v_pptx": "image4.jpeg",
+  "typ": "vysadba",
+  "priznaky": [],
+  "tyka_se": [
+   "cotoneaster-dammeri"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cotoneaster-dammeri-skogholm_01.jpg",
+  "poradi": 5,
+  "snimek": 4,
+  "zdroj_v_pptx": "image5.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "cotoneaster-dammeri-skogholm"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cotoneaster-dammeri-skogholm_02.jpg",
+  "poradi": 6,
+  "snimek": 4,
+  "zdroj_v_pptx": "image6.jpeg",
+  "typ": "plod",
+  "priznaky": [
+   "vodoznak"
+  ],
+  "tyka_se": [
+   "cotoneaster-dammeri-skogholm"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cotoneaster-microphyllus-cochleatus_01.jpg",
+  "poradi": 7,
+  "snimek": 5,
+  "zdroj_v_pptx": "image7.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "cotoneaster-microphyllus-cochleatus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cotoneaster-microphyllus-cochleatus_02.jpg",
+  "poradi": 8,
+  "snimek": 5,
+  "zdroj_v_pptx": "image8.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "cotoneaster-microphyllus-cochleatus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cotoneaster-microphyllus-cochleatus_03.jpg",
+  "poradi": 9,
+  "snimek": 5,
+  "zdroj_v_pptx": "image9.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "cotoneaster-microphyllus-cochleatus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cotoneaster-microphyllus-cochleatus_04.jpg",
+  "poradi": 10,
+  "snimek": 5,
+  "zdroj_v_pptx": "image10.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "cotoneaster-microphyllus-cochleatus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cotoneaster-salicifolius_01.jpg",
+  "poradi": 11,
+  "snimek": 6,
+  "zdroj_v_pptx": "image11.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "cotoneaster-salicifolius"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cotoneaster-salicifolius_02.jpg",
+  "poradi": 12,
+  "snimek": 6,
+  "zdroj_v_pptx": "image12.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "cotoneaster-salicifolius"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pyracantha-coccinea_01.jpg",
+  "poradi": 13,
+  "snimek": 8,
+  "zdroj_v_pptx": "image13.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "pyracantha-coccinea"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pyracantha-coccinea_02.jpg",
+  "poradi": 14,
+  "snimek": 8,
+  "zdroj_v_pptx": "image14.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "pyracantha-coccinea"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pyracantha-coccinea-kasan_01.jpg",
+  "poradi": 15,
+  "snimek": 9,
+  "zdroj_v_pptx": "image15.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "pyracantha-coccinea-kasan"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-laurocerasus_01.jpg",
+  "poradi": 16,
+  "snimek": 10,
+  "zdroj_v_pptx": "image16.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-laurocerasus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-laurocerasus_02.jpg",
+  "poradi": 17,
+  "snimek": 10,
+  "zdroj_v_pptx": "image17.jpeg",
+  "typ": "list",
+  "priznaky": [
+   "sipky"
+  ],
+  "tyka_se": [
+   "prunus-laurocerasus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-laurocerasus_03.jpg",
+  "poradi": 18,
+  "snimek": 11,
+  "zdroj_v_pptx": "image18.jpeg",
+  "typ": "vysadba",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-laurocerasus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-laurocerasus-schipkaensis_01.jpg",
+  "poradi": 19,
+  "snimek": 12,
+  "zdroj_v_pptx": "image19.jpeg",
+  "typ": "habitus",
+  "priznaky": [
+   "vodoznak"
+  ],
+  "tyka_se": [
+   "prunus-laurocerasus-schipkaensis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-laurocerasus-zabeliana_01.jpg",
+  "poradi": 20,
+  "snimek": 13,
+  "zdroj_v_pptx": "image20.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-laurocerasus-zabeliana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "buxus-sempervirens_01.jpg",
+  "poradi": 21,
+  "snimek": 14,
+  "zdroj_v_pptx": "image21.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "buxus-sempervirens"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "buxus-sempervirens_02.jpg",
+  "poradi": 22,
+  "snimek": 14,
+  "zdroj_v_pptx": "image22.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "buxus-sempervirens"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "buxus-sempervirens_03.jpg",
+  "poradi": 23,
+  "snimek": 14,
+  "zdroj_v_pptx": "image23.jpeg",
+  "typ": "poskozeni",
+  "priznaky": [],
+  "tyka_se": [
+   "buxus-sempervirens"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "buxus-sempervirens-aureovariegatus_01.jpg",
+  "poradi": 24,
+  "snimek": 15,
+  "zdroj_v_pptx": "image24.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "buxus-sempervirens-aureovariegatus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "lonicera-nitida_01.jpg",
+  "poradi": 25,
+  "snimek": 16,
+  "zdroj_v_pptx": "image25.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "lonicera-nitida"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "lonicera-nitida_02.jpg",
+  "poradi": 26,
+  "snimek": 16,
+  "zdroj_v_pptx": "image26.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "lonicera-nitida"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "lonicera-pileata_01.jpg",
+  "poradi": 27,
+  "snimek": 17,
+  "zdroj_v_pptx": "image27.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "lonicera-pileata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "lonicera-pileata_02.jpg",
+  "poradi": 28,
+  "snimek": 17,
+  "zdroj_v_pptx": "image28.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "lonicera-pileata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "lonicera-pileata_03.jpg",
+  "poradi": 29,
+  "snimek": 18,
+  "zdroj_v_pptx": "image29.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "lonicera-pileata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "lonicera-pileata_04.jpg",
+  "poradi": 30,
+  "snimek": 19,
+  "zdroj_v_pptx": "image30.jpeg",
+  "typ": "srovnani",
+  "priznaky": [
+   "nazev"
+  ],
+  "tyka_se": [
+   "lonicera-nitida",
+   "lonicera-pileata"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "berberis-candidula_01.jpg",
+  "poradi": 31,
+  "snimek": 20,
+  "zdroj_v_pptx": "image31.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "berberis-candidula"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "berberis-candidula_02.jpg",
+  "poradi": 32,
+  "snimek": 20,
+  "zdroj_v_pptx": "image32.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "berberis-candidula"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "berberis-candidula_03.jpg",
+  "poradi": 33,
+  "snimek": 20,
+  "zdroj_v_pptx": "image33.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "berberis-candidula"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "berberis-candidula_04.jpg",
+  "poradi": 34,
+  "snimek": 21,
+  "zdroj_v_pptx": "image34.jpeg",
+  "typ": "list-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "berberis-candidula"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "berberis-verruculosa_01.jpg",
+  "poradi": 35,
+  "snimek": 22,
+  "zdroj_v_pptx": "image35.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "berberis-verruculosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "berberis-verruculosa_02.jpg",
+  "poradi": 36,
+  "snimek": 22,
+  "zdroj_v_pptx": "image36.jpeg",
+  "typ": "list-lic-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "berberis-verruculosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "berberis-verruculosa_03.jpg",
+  "poradi": 37,
+  "snimek": 22,
+  "zdroj_v_pptx": "image37.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "berberis-verruculosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "berberis-verruculosa_04.jpg",
+  "poradi": 38,
+  "snimek": 23,
+  "zdroj_v_pptx": "image38.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "berberis-verruculosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "berberis-verruculosa_05.jpg",
+  "poradi": 39,
+  "snimek": 24,
+  "zdroj_v_pptx": "image39.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "berberis-verruculosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "berberis-julianae_01.jpg",
+  "poradi": 40,
+  "snimek": 25,
+  "zdroj_v_pptx": "image40.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "berberis-julianae"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "berberis-julianae_02.jpg",
+  "poradi": 41,
+  "snimek": 25,
+  "zdroj_v_pptx": "image41.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "berberis-julianae"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "berberis-julianae_03.jpg",
+  "poradi": 42,
+  "snimek": 25,
+  "zdroj_v_pptx": "image42.jpeg",
+  "typ": "list-lic-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "berberis-julianae"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "berberis-gagnepainii-lanceifolia_01.jpg",
+  "poradi": 43,
+  "snimek": 26,
+  "zdroj_v_pptx": "image43.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "berberis-gagnepainii-lanceifolia"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "berberis-gagnepainii-lanceifolia_02.jpg",
+  "poradi": 44,
+  "snimek": 26,
+  "zdroj_v_pptx": "image44.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "berberis-gagnepainii-lanceifolia"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "berberis-gagnepainii-lanceifolia_03.jpg",
+  "poradi": 45,
+  "snimek": 26,
+  "zdroj_v_pptx": "image45.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "berberis-gagnepainii-lanceifolia"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "mahonia-aquifolium_01.jpg",
+  "poradi": 46,
+  "snimek": 27,
+  "zdroj_v_pptx": "image46.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "mahonia-aquifolium"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "mahonia-bealei_01.jpg",
+  "poradi": 47,
+  "snimek": 28,
+  "zdroj_v_pptx": "image47.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "mahonia-bealei"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "mahonia-bealei_02.jpg",
+  "poradi": 48,
+  "snimek": 28,
+  "zdroj_v_pptx": "image48.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "mahonia-bealei"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "kalmia-latifolia_01.jpg",
+  "poradi": 49,
+  "snimek": 29,
+  "zdroj_v_pptx": "image49.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "kalmia-latifolia"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "kalmia-latifolia_02.jpg",
+  "poradi": 50,
+  "snimek": 29,
+  "zdroj_v_pptx": "image50.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "kalmia-latifolia"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "kalmia-latifolia_03.jpg",
+  "poradi": 51,
+  "snimek": 29,
+  "zdroj_v_pptx": "image51.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "kalmia-latifolia"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "kalmia-latifolia_04.jpg",
+  "poradi": 52,
+  "snimek": 30,
+  "zdroj_v_pptx": "image52.jpeg",
+  "typ": "list-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "kalmia-latifolia"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "kalmia-angustifolia_01.jpg",
+  "poradi": 53,
+  "snimek": 31,
+  "zdroj_v_pptx": "image53.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "kalmia-angustifolia"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "kalmia-angustifolia_02.jpg",
+  "poradi": 54,
+  "snimek": 31,
+  "zdroj_v_pptx": "image54.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "kalmia-angustifolia"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "kalmia-angustifolia_03.jpg",
+  "poradi": 55,
+  "snimek": 31,
+  "zdroj_v_pptx": "image55.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "kalmia-angustifolia"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "calluna-vulgaris_01.jpg",
+  "poradi": 56,
+  "snimek": 32,
+  "zdroj_v_pptx": "image56.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "calluna-vulgaris"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "calluna-vulgaris_02.jpg",
+  "poradi": 57,
+  "snimek": 32,
+  "zdroj_v_pptx": "image57.jpeg",
+  "typ": "list",
+  "priznaky": [
+   "meritko"
+  ],
+  "tyka_se": [
+   "calluna-vulgaris"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "calluna-vulgaris_03.jpg",
+  "poradi": 58,
+  "snimek": 32,
+  "zdroj_v_pptx": "image58.jpeg",
+  "typ": "kvet",
+  "priznaky": [
+   "meritko"
+  ],
+  "tyka_se": [
+   "calluna-vulgaris"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "erica-carnea_01.jpg",
+  "poradi": 59,
+  "snimek": 33,
+  "zdroj_v_pptx": "image59.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "erica-carnea"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "erica-carnea_02.jpg",
+  "poradi": 60,
+  "snimek": 33,
+  "zdroj_v_pptx": "image60.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "erica-carnea"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "erica-carnea_03.jpg",
+  "poradi": 61,
+  "snimek": 34,
+  "zdroj_v_pptx": "image61.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "erica-carnea"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "erica-tetralix_01.jpg",
+  "poradi": 62,
+  "snimek": 35,
+  "zdroj_v_pptx": "image62.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "erica-tetralix"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "erica-tetralix_02.jpg",
+  "poradi": 63,
+  "snimek": 35,
+  "zdroj_v_pptx": "image63.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "erica-tetralix"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "erica-tetralix_03.jpg",
+  "poradi": 64,
+  "snimek": 35,
+  "zdroj_v_pptx": "image64.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "erica-tetralix"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "erica-tetralix_04.jpg",
+  "poradi": 65,
+  "snimek": 35,
+  "zdroj_v_pptx": "image65.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "erica-tetralix"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "erica-tetralix_05.jpg",
+  "poradi": 66,
+  "snimek": 36,
+  "zdroj_v_pptx": "image66.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "erica-tetralix"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "erica-tetralix_06.jpg",
+  "poradi": 67,
+  "snimek": 36,
+  "zdroj_v_pptx": "image67.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "erica-tetralix"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "erica-tetralix_07.jpg",
+  "poradi": 68,
+  "snimek": 36,
+  "zdroj_v_pptx": "image68.png",
+  "typ": "screenshot",
+  "priznaky": [
+   "screenshot",
+   "nazev"
+  ],
+  "tyka_se": [
+   "erica-tetralix"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "pieris-floribunda_01.jpg",
+  "poradi": 69,
+  "snimek": 37,
+  "zdroj_v_pptx": "image69.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "pieris-floribunda"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pieris-floribunda_02.jpg",
+  "poradi": 70,
+  "snimek": 37,
+  "zdroj_v_pptx": "image70.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "pieris-floribunda"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pieris-floribunda_03.jpg",
+  "poradi": 71,
+  "snimek": 37,
+  "zdroj_v_pptx": "image71.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "pieris-floribunda"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pieris-floribunda_04.jpg",
+  "poradi": 72,
+  "snimek": 38,
+  "zdroj_v_pptx": "image72.jpeg",
+  "typ": "list",
+  "priznaky": [
+   "vodoznak"
+  ],
+  "tyka_se": [
+   "pieris-floribunda"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pieris-floribunda_05.jpg",
+  "poradi": 73,
+  "snimek": 38,
+  "zdroj_v_pptx": "image73.jpeg",
+  "typ": "plod",
+  "priznaky": [
+   "vodoznak"
+  ],
+  "tyka_se": [
+   "pieris-floribunda"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pieris-japonica_01.jpg",
+  "poradi": 74,
+  "snimek": 39,
+  "zdroj_v_pptx": "image74.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "pieris-japonica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pieris-japonica_02.jpg",
+  "poradi": 75,
+  "snimek": 39,
+  "zdroj_v_pptx": "image75.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "pieris-japonica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pieris-japonica_03.jpg",
+  "poradi": 76,
+  "snimek": 39,
+  "zdroj_v_pptx": "image76.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "pieris-japonica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pieris-forest-flame_01.jpg",
+  "poradi": 77,
+  "snimek": 40,
+  "zdroj_v_pptx": "image77.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "pieris-forest-flame"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pieris-forest-flame_02.jpg",
+  "poradi": 78,
+  "snimek": 40,
+  "zdroj_v_pptx": "image78.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "pieris-forest-flame"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "andromeda-polifolia_01.jpg",
+  "poradi": 79,
+  "snimek": 41,
+  "zdroj_v_pptx": "image79.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "andromeda-polifolia"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "andromeda-polifolia_02.jpg",
+  "poradi": 80,
+  "snimek": 41,
+  "zdroj_v_pptx": "image80.jpeg",
+  "typ": "list-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "andromeda-polifolia"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "andromeda-polifolia_03.jpg",
+  "poradi": 81,
+  "snimek": 41,
+  "zdroj_v_pptx": "image81.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "andromeda-polifolia"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "arctostaphylos-uva-ursi_01.jpg",
+  "poradi": 82,
+  "snimek": 42,
+  "zdroj_v_pptx": "image82.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "arctostaphylos-uva-ursi"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "arctostaphylos-uva-ursi_02.jpg",
+  "poradi": 83,
+  "snimek": 42,
+  "zdroj_v_pptx": "image83.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "arctostaphylos-uva-ursi"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "arctostaphylos-uva-ursi_03.jpg",
+  "poradi": 84,
+  "snimek": 42,
+  "zdroj_v_pptx": "image84.jpeg",
+  "typ": "list-lic-rub",
+  "priznaky": [
+   "vodoznak"
+  ],
+  "tyka_se": [
+   "arctostaphylos-uva-ursi"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "vaccinium-vitis-idaea_01.jpg",
+  "poradi": 85,
+  "snimek": 43,
+  "zdroj_v_pptx": "image85.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "vaccinium-vitis-idaea"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "vaccinium-vitis-idaea_02.jpg",
+  "poradi": 86,
+  "snimek": 43,
+  "zdroj_v_pptx": "image86.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "vaccinium-vitis-idaea"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "vaccinium-vitis-idaea_03.jpg",
+  "poradi": 87,
+  "snimek": 43,
+  "zdroj_v_pptx": "image87.jpeg",
+  "typ": "list-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "vaccinium-vitis-idaea"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "arctostaphylos-uva-ursi_04.jpg",
+  "poradi": 88,
+  "snimek": 44,
+  "zdroj_v_pptx": "image88.png",
+  "typ": "srovnani",
+  "priznaky": [
+   "screenshot",
+   "nazev"
+  ],
+  "tyka_se": [
+   "arctostaphylos-uva-ursi",
+   "vaccinium-vitis-idaea"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "rhododendron-luteum_01.jpg",
+  "poradi": 89,
+  "snimek": 45,
+  "zdroj_v_pptx": "image89.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "rhododendron-luteum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "rhododendron-luteum_02.jpg",
+  "poradi": 90,
+  "snimek": 45,
+  "zdroj_v_pptx": "image90.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "rhododendron-luteum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "rhododendron-japonicum_01.jpg",
+  "poradi": 91,
+  "snimek": 46,
+  "zdroj_v_pptx": "image91.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "rhododendron-japonicum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "rhododendron-japonicum_02.jpg",
+  "poradi": 92,
+  "snimek": 46,
+  "zdroj_v_pptx": "image92.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "rhododendron-japonicum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "rhododendron-ponticum_01.jpg",
+  "poradi": 93,
+  "snimek": 47,
+  "zdroj_v_pptx": "image93.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "rhododendron-ponticum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "rhododendron-ponticum_02.jpg",
+  "poradi": 94,
+  "snimek": 47,
+  "zdroj_v_pptx": "image94.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "rhododendron-ponticum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "rhododendron-ferrugineum_01.jpg",
+  "poradi": 95,
+  "snimek": 48,
+  "zdroj_v_pptx": "image95.jpeg",
+  "typ": "stanoviste",
+  "priznaky": [],
+  "tyka_se": [
+   "rhododendron-ferrugineum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "rhododendron-ferrugineum_02.jpg",
+  "poradi": 96,
+  "snimek": 48,
+  "zdroj_v_pptx": "image96.jpeg",
+  "typ": "list-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "rhododendron-ferrugineum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "rhododendron-ferrugineum_03.jpg",
+  "poradi": 97,
+  "snimek": 48,
+  "zdroj_v_pptx": "image97.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "rhododendron-ferrugineum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "rhododendron-hirsutum_01.jpg",
+  "poradi": 98,
+  "snimek": 49,
+  "zdroj_v_pptx": "image98.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "rhododendron-hirsutum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "rhododendron-hirsutum_02.jpg",
+  "poradi": 99,
+  "snimek": 49,
+  "zdroj_v_pptx": "image99.jpeg",
+  "typ": "stanoviste",
+  "priznaky": [],
+  "tyka_se": [
+   "rhododendron-hirsutum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "rhododendron-impeditum_01.jpg",
+  "poradi": 100,
+  "snimek": 50,
+  "zdroj_v_pptx": "image100.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "rhododendron-impeditum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "rhododendron-impeditum_02.jpg",
+  "poradi": 101,
+  "snimek": 50,
+  "zdroj_v_pptx": "image101.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "rhododendron-impeditum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "rhododendron-impeditum_03.jpg",
+  "poradi": 102,
+  "snimek": 51,
+  "zdroj_v_pptx": "image102.png",
+  "typ": "screenshot",
+  "priznaky": [
+   "screenshot",
+   "nazev"
+  ],
+  "tyka_se": [
+   "rhododendron-impeditum"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "rhododendron-impeditum_04.jpg",
+  "poradi": 103,
+  "snimek": 51,
+  "zdroj_v_pptx": "image103.png",
+  "typ": "screenshot",
+  "priznaky": [
+   "screenshot",
+   "nazev"
+  ],
+  "tyka_se": [
+   "rhododendron-impeditum"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "rhododendron-cunninghams-white_01.jpg",
+  "poradi": 104,
+  "snimek": 52,
+  "zdroj_v_pptx": "image104.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "rhododendron-cunninghams-white"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "rhododendron-cunninghams-white_02.jpg",
+  "poradi": 105,
+  "snimek": 52,
+  "zdroj_v_pptx": "image105.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "rhododendron-cunninghams-white"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "rhododendron-caucasicum_01.jpg",
+  "poradi": 106,
+  "snimek": 53,
+  "zdroj_v_pptx": "image106.jpeg",
+  "typ": "stanoviste",
+  "priznaky": [],
+  "tyka_se": [
+   "rhododendron-caucasicum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "rhododendron-caucasicum_02.jpg",
+  "poradi": 107,
+  "snimek": 53,
+  "zdroj_v_pptx": "image107.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "rhododendron-caucasicum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "ledum-palustre_01.jpg",
+  "poradi": 108,
+  "snimek": 54,
+  "zdroj_v_pptx": "image108.jpeg",
+  "typ": "list-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "ledum-palustre"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "ledum-palustre_02.jpg",
+  "poradi": 109,
+  "snimek": 54,
+  "zdroj_v_pptx": "image109.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "ledum-palustre"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "ledum-palustre_03.jpg",
+  "poradi": 110,
+  "snimek": 54,
+  "zdroj_v_pptx": "image110.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "ledum-palustre"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "ledum-palustre_04.jpg",
+  "poradi": 111,
+  "snimek": 54,
+  "zdroj_v_pptx": "image111.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "ledum-palustre"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "vinca-minor_01.jpg",
+  "poradi": 112,
+  "snimek": 55,
+  "zdroj_v_pptx": "image112.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "vinca-minor"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "vinca-minor_02.jpg",
+  "poradi": 113,
+  "snimek": 55,
+  "zdroj_v_pptx": "image113.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "vinca-minor"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "vinca-major_01.jpg",
+  "poradi": 114,
+  "snimek": 56,
+  "zdroj_v_pptx": "image114.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "vinca-major"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "vinca-major_02.jpg",
+  "poradi": 115,
+  "snimek": 57,
+  "zdroj_v_pptx": "image115.jpeg",
+  "typ": "srovnani",
+  "priznaky": [
+   "meritko"
+  ],
+  "tyka_se": [
+   "vinca-major",
+   "vinca-minor"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "vinca-major_03.jpg",
+  "poradi": 116,
+  "snimek": 57,
+  "zdroj_v_pptx": "image116.jpeg",
+  "typ": "srovnani",
+  "priznaky": [
+   "meritko"
+  ],
+  "tyka_se": [
+   "vinca-major",
+   "vinca-minor"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pachysandra-terminalis_01.jpg",
+  "poradi": 117,
+  "snimek": 58,
+  "zdroj_v_pptx": "image117.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "pachysandra-terminalis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pachysandra-terminalis_02.jpg",
+  "poradi": 118,
+  "snimek": 58,
+  "zdroj_v_pptx": "image118.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "pachysandra-terminalis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pachysandra-terminalis_03.jpg",
+  "poradi": 119,
+  "snimek": 58,
+  "zdroj_v_pptx": "image119.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "pachysandra-terminalis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "paxistima-canbyi_01.jpg",
+  "poradi": 120,
+  "snimek": 59,
+  "zdroj_v_pptx": "image120.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "paxistima-canbyi"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "paxistima-canbyi_02.jpg",
+  "poradi": 121,
+  "snimek": 59,
+  "zdroj_v_pptx": "image121.jpeg",
+  "typ": "list",
+  "priznaky": [
+   "vodoznak"
+  ],
+  "tyka_se": [
+   "paxistima-canbyi"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "paxistima-canbyi_03.jpg",
+  "poradi": 122,
+  "snimek": 59,
+  "zdroj_v_pptx": "image122.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "paxistima-canbyi"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "paxistima-canbyi_04.jpg",
+  "poradi": 123,
+  "snimek": 60,
+  "zdroj_v_pptx": "image123.jpeg",
+  "typ": "stanoviste",
+  "priznaky": [],
+  "tyka_se": [
+   "paxistima-canbyi"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "euonymus-fortunei_01.jpg",
+  "poradi": 124,
+  "snimek": 61,
+  "zdroj_v_pptx": "image124.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "euonymus-fortunei"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "euonymus-fortunei_02.jpg",
+  "poradi": 125,
+  "snimek": 61,
+  "zdroj_v_pptx": "image125.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "euonymus-fortunei"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "euonymus-fortunei-kultivary_01.jpg",
+  "poradi": 126,
+  "snimek": 62,
+  "zdroj_v_pptx": "image126.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "euonymus-fortunei-kultivary"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "euonymus-fortunei-kultivary_02.jpg",
+  "poradi": 127,
+  "snimek": 62,
+  "zdroj_v_pptx": "image127.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "euonymus-fortunei-kultivary"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "euonymus-fortunei-kultivary_03.jpg",
+  "poradi": 128,
+  "snimek": 62,
+  "zdroj_v_pptx": "image128.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "euonymus-fortunei-kultivary"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "euonymus-fortunei-kultivary_04.jpg",
+  "poradi": 129,
+  "snimek": 63,
+  "zdroj_v_pptx": "image129.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "euonymus-fortunei-kultivary"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "euonymus-fortunei-kultivary_05.jpg",
+  "poradi": 130,
+  "snimek": 63,
+  "zdroj_v_pptx": "image130.png",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "euonymus-fortunei-kultivary"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "ilex-aquifolium_01.jpg",
+  "poradi": 131,
+  "snimek": 64,
+  "zdroj_v_pptx": "image131.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "ilex-aquifolium"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "ilex-aquifolium_02.jpg",
+  "poradi": 132,
+  "snimek": 64,
+  "zdroj_v_pptx": "image132.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "ilex-aquifolium"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "ilex-aquifolium_03.jpg",
+  "poradi": 133,
+  "snimek": 64,
+  "zdroj_v_pptx": "image133.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "ilex-aquifolium"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "ilex-crenata_01.jpg",
+  "poradi": 134,
+  "snimek": 65,
+  "zdroj_v_pptx": "image134.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "ilex-crenata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "ilex-crenata_02.jpg",
+  "poradi": 135,
+  "snimek": 65,
+  "zdroj_v_pptx": "image135.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "ilex-crenata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "ilex-crenata_03.jpg",
+  "poradi": 136,
+  "snimek": 65,
+  "zdroj_v_pptx": "image136.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "ilex-crenata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "ilex-crenata_04.jpg",
+  "poradi": 137,
+  "snimek": 66,
+  "zdroj_v_pptx": "image137.png",
+  "typ": "vysadba",
+  "priznaky": [],
+  "tyka_se": [
+   "ilex-crenata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "ilex-meserveae_01.jpg",
+  "poradi": 138,
+  "snimek": 67,
+  "zdroj_v_pptx": "image138.jpeg",
+  "typ": "list",
+  "priznaky": [
+   "vodoznak"
+  ],
+  "tyka_se": [
+   "ilex-meserveae"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "ilex-meserveae_02.jpg",
+  "poradi": 139,
+  "snimek": 67,
+  "zdroj_v_pptx": "image139.jpeg",
+  "typ": "plod",
+  "priznaky": [
+   "vodoznak"
+  ],
+  "tyka_se": [
+   "ilex-meserveae"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "lavandula-officinalis_01.jpg",
+  "poradi": 140,
+  "snimek": 68,
+  "zdroj_v_pptx": "image140.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "lavandula-officinalis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "lavandula-officinalis_02.jpg",
+  "poradi": 141,
+  "snimek": 68,
+  "zdroj_v_pptx": "image141.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "lavandula-officinalis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "lavandula-officinalis-hidcote_01.jpg",
+  "poradi": 142,
+  "snimek": 69,
+  "zdroj_v_pptx": "image142.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "lavandula-officinalis-hidcote"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "daphne-cneorum_01.jpg",
+  "poradi": 143,
+  "snimek": 70,
+  "zdroj_v_pptx": "image143.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "daphne-cneorum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "viburnum-rhytidophyllum_01.jpg",
+  "poradi": 144,
+  "snimek": 71,
+  "zdroj_v_pptx": "image144.jpeg",
+  "typ": "list-lic-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "viburnum-rhytidophyllum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "viburnum-rhytidophyllum_02.jpg",
+  "poradi": 145,
+  "snimek": 71,
+  "zdroj_v_pptx": "image145.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "viburnum-rhytidophyllum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "viburnum-pragense_01.jpg",
+  "poradi": 146,
+  "snimek": 72,
+  "zdroj_v_pptx": "image146.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "viburnum-pragense"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "viburnum-pragense_02.jpg",
+  "poradi": 147,
+  "snimek": 72,
+  "zdroj_v_pptx": "image147.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "viburnum-pragense"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "sinarundinaria-nitida_01.jpg",
+  "poradi": 148,
+  "snimek": 73,
+  "zdroj_v_pptx": "image148.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "sinarundinaria-nitida"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "sinarundinaria-nitida_02.jpg",
+  "poradi": 149,
+  "snimek": 73,
+  "zdroj_v_pptx": "image149.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "sinarundinaria-nitida"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "sinarundinaria-nitida_03.jpg",
+  "poradi": 150,
+  "snimek": 73,
+  "zdroj_v_pptx": "image150.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "sinarundinaria-nitida"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "sasa-pumila_01.jpg",
+  "poradi": 151,
+  "snimek": 74,
+  "zdroj_v_pptx": "image151.jpeg",
+  "typ": "habitus",
+  "priznaky": [
+   "vodoznak"
+  ],
+  "tyka_se": [
+   "sasa-pumila"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "sasa-pumila_02.jpg",
+  "poradi": 152,
+  "snimek": 74,
+  "zdroj_v_pptx": "image152.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "sasa-pumila"
+  ],
+  "pro_kviz": true
+ }
+]

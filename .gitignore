@@ -1,0 +1,14 @@
+# zdrojové prezentace leží o složku výš a do repozitáře nepatří (stovky MB)
+*.pptx
+
+# kontaktní archy jsou pracovní podklad, generují se skriptem
+skripty/archy/
+
+# jednosouborové offline verze se dají kdykoli vyrobit skripty/pack.py
+# (pokud je chcete nabízet ke stažení, smažte tenhle řádek)
+offline/
+
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini
