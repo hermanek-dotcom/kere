@@ -931,13 +931,11 @@
   "snimek": 85,
   "zdroj_v_pptx": "image199.jpeg",
   "typ": "pupen",
-  "priznaky": [
-   "overit"
-  ],
+  "priznaky": [],
   "tyka_se": [
    "tilia-cordata"
   ],
-  "pro_kviz": false
+  "pro_kviz": true
  },
  {
   "soubor": "tilia-platyphyllos_03.jpg",
@@ -945,13 +943,11 @@
   "snimek": 85,
   "zdroj_v_pptx": "image200.jpeg",
   "typ": "pupen",
-  "priznaky": [
-   "overit"
-  ],
+  "priznaky": [],
   "tyka_se": [
    "tilia-platyphyllos"
   ],
-  "pro_kviz": false
+  "pro_kviz": true
  },
  {
   "soubor": "tilia-vulgaris-pallida_01.jpg",

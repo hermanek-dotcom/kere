@@ -1705,21 +1705,19 @@
   "pro_kviz": false
  },
  {
-  "soubor": "metasequoia-glyptostroboides_01.jpg",
+  "soubor": "taxodium-distichum_09.jpg",
   "poradi": 142,
   "snimek": 64,
   "zdroj_v_pptx": "image141.jpeg",
   "typ": "vetev",
-  "priznaky": [
-   "overit"
-  ],
+  "priznaky": [],
   "tyka_se": [
-   "metasequoia-glyptostroboides"
+   "taxodium-distichum"
   ],
-  "pro_kviz": false
+  "pro_kviz": true
  },
  {
-  "soubor": "metasequoia-glyptostroboides_02.jpg",
+  "soubor": "metasequoia-glyptostroboides_01.jpg",
   "poradi": 143,
   "snimek": 65,
   "zdroj_v_pptx": "image142.jpeg",
@@ -1731,7 +1729,7 @@
   "pro_kviz": true
  },
  {
-  "soubor": "metasequoia-glyptostroboides_03.jpg",
+  "soubor": "metasequoia-glyptostroboides_02.jpg",
   "poradi": 144,
   "snimek": 65,
   "zdroj_v_pptx": "image143.jpeg",
@@ -1743,7 +1741,7 @@
   "pro_kviz": true
  },
  {
-  "soubor": "metasequoia-glyptostroboides_04.jpg",
+  "soubor": "metasequoia-glyptostroboides_03.jpg",
   "poradi": 145,
   "snimek": 65,
   "zdroj_v_pptx": "image144.jpeg",
@@ -1755,7 +1753,7 @@
   "pro_kviz": true
  },
  {
-  "soubor": "metasequoia-glyptostroboides_05.jpg",
+  "soubor": "metasequoia-glyptostroboides_04.jpg",
   "poradi": 146,
   "snimek": 66,
   "zdroj_v_pptx": "image145.jpeg",

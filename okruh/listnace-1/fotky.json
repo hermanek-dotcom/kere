@@ -184,9 +184,9 @@
   "poradi": 16,
   "snimek": 9,
   "zdroj_v_pptx": "image16.jpeg",
-  "typ": "srovnani",
+  "typ": "list-lic-rub",
   "priznaky": [
-   "overit"
+   "dvojice"
   ],
   "tyka_se": [
    "catalpa-speciosa"

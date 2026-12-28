@@ -1058,13 +1058,11 @@
   "snimek": 126,
   "zdroj_v_pptx": "image311.jpeg",
   "typ": "list",
-  "priznaky": [
-   "overit"
-  ],
+  "priznaky": [],
   "tyka_se": [
    "gymnocladus-dioicus"
   ],
-  "pro_kviz": false
+  "pro_kviz": true
  },
  {
   "soubor": "gymnocladus-dioicus_04.jpg",

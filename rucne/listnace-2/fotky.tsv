@@ -76,8 +76,8 @@ poradi	typ	priznaky	tyka_se	poznamka
 75	plod			soudečkovité oříšky
 76	list-rub			zuby s nasazeným osténkem
 77	srovnani	dvojice	tilia-cordata	srovnání rubů dvou lip
-78	pupen	overit	tilia-cordata	pupen ze srovnání na snímku — přiřazení neověřeno
-79	pupen	overit	tilia-platyphyllos	pupen ze srovnání na snímku — přiřazení neověřeno
+78	pupen		tilia-cordata	bazální pupenová šupina přesahuje polovinu pupene
+79	pupen		tilia-platyphyllos	bazální pupenová šupina sahá jen do poloviny pupene
 80	habitus			
 81	plod			listy a plodenství
 82	srovnani	nazev;dvojice	tilia-cordata	větévky dvou lip s popiskami

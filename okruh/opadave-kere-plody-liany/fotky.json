@@ -1436,13 +1436,11 @@
   "snimek": 66,
   "zdroj_v_pptx": "image118.jpeg",
   "typ": "list",
-  "priznaky": [
-   "overit"
-  ],
+  "priznaky": [],
   "tyka_se": [
    "hedera-colchica"
   ],
-  "pro_kviz": false
+  "pro_kviz": true
  },
  {
   "soubor": "hedera-colchica_02.jpg",
