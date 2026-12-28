@@ -24,11 +24,11 @@ FOTO_HRANA, FOTO_KVALITA = 900, 80
 NAHLED_HRANA, NAHLED_KVALITA = 320, 72
 
 # příznaky, které vyřazují snímek z otázek (ve zpětné vazbě se pořád ukáže)
-NEPOUZITELNE = {'nazev', 'screenshot', 'kresba', 'mapa', 'herbar', 'overit'}
+NEPOUZITELNE = {'nazev', 'screenshot', 'kresba', 'mapa', 'herbar', 'overit', 'dvojice'}
 
 # typy, které aplikace umí pojmenovat (TYP_CZ v index.html); překlep se jinak
 # projeví až tím, že se fotka nedá filtrovat a popisek zůstane bez diakritiky
-ZNAME_TYPY = {'habitus', 'vetev', 'vetev-lic', 'vetev-rub', 'list', 'list-lic',
+ZNAME_TYPY = {'habitus', 'vetev', 'vetev-lic', 'vetev-rub', 'pupen', 'list', 'list-lic',
               'list-rub', 'list-lic-rub', 'kvet', 'plod', 'siska', 'semeno',
               'kura', 'stanoviste', 'vysadba', 'srovnani', 'poskozeni',
               'screenshot', 'mapa', 'kresba', 'neurceno'}
@@ -179,7 +179,7 @@ def sestav(okruh_id):
             male += os.path.getsize(os.path.join(nahled_dir, jmeno))
             # z otázek jsou venku snímky, které odpověď prozrazují (napsané jméno,
             # snímek obrazovky), kresby a mapy místo fotografií a vše neověřené
-            pro_kviz = (not (set(priznaky) & NEPOUZITELNE)) and typ != 'neurceno'
+            pro_kviz = (not ((set(priznaky) | {typ}) & NEPOUZITELNE)) and typ != 'neurceno'
             manifest.append({'soubor': jmeno, 'poradi': poradi, 'snimek': n,
                              'zdroj_v_pptx': zdrojovy, 'typ': typ,
                              'priznaky': priznaky, 'tyka_se': tyka_se,
@@ -187,6 +187,39 @@ def sestav(okruh_id):
             for t in tyka_se:
                 if t in taxony:
                     taxony[t]['obr'].append({'s': jmeno, 't': typ, 'q': pro_kviz})
+
+    # --- fotografie mimo prezentaci ---------------------------------------
+    # rucne/<okruh>/vlastni.tsv + složka vlastni/ ; sloupce:
+    #   soubor, taxon, typ, priznaky, poznamka, zdroj
+    vlastni_dir = os.path.join(rucne, 'vlastni')
+    zdroje = []
+    for r in tsv(os.path.join(rucne, 'vlastni.tsv'), povinne=False):
+        tid = r['taxon']
+        if tid not in taxony:
+            print('  pozor: vlastní fotka ukazuje na taxon mimo okruh:', tid)
+            continue
+        cesta = os.path.join(vlastni_dir, r['soubor'])
+        if not os.path.exists(cesta):
+            raise SystemExit('chybí soubor %s' % cesta)
+        poradi += 1
+        typ = r.get('typ') or 'neurceno'
+        priznaky = [x for x in (r.get('priznaky') or '').split(';') if x]
+        citac[tid] = citac.get(tid, 0) + 1
+        jmeno = '%s_%02d.jpg' % (tid, citac[tid])
+        bajty = io.open(cesta, 'rb').read()
+        puvodni += len(bajty)
+        uloz_obrazek(bajty, os.path.join(foto_dir, jmeno), FOTO_HRANA, FOTO_KVALITA)
+        uloz_obrazek(bajty, os.path.join(nahled_dir, jmeno), NAHLED_HRANA, NAHLED_KVALITA)
+        velke += os.path.getsize(os.path.join(foto_dir, jmeno))
+        male += os.path.getsize(os.path.join(nahled_dir, jmeno))
+        pro_kviz = (not ((set(priznaky) | {typ}) & NEPOUZITELNE)) and typ != 'neurceno'
+        manifest.append({'soubor': jmeno, 'poradi': poradi, 'snimek': None,
+                         'zdroj_v_pptx': None, 'typ': typ, 'priznaky': priznaky,
+                         'tyka_se': [tid], 'pro_kviz': pro_kviz,
+                         'zdroj': r.get('zdroj') or ''})
+        taxony[tid]['obr'].append({'s': jmeno, 't': typ, 'q': pro_kviz})
+        if r.get('zdroj') and r['zdroj'] not in zdroje:
+            zdroje.append(r['zdroj'])
 
     # --- záměnové páry ----------------------------------------------------
     zameny = []
@@ -204,6 +237,7 @@ def sestav(okruh_id):
         'zdroj': meta.get('zdroj', ''),
         'taxony': list(taxony.values()),
         'zameny': zameny,
+        'zdroje': zdroje,
     }
     cil = os.path.join(ROOT, 'okruh', okruh_id)
     with io.open(os.path.join(cil, 'data.json'), 'w', encoding='utf-8') as f:

@@ -309,7 +309,7 @@ const nahledSrc = f => window.IMGS ? imgSrc(f) : NAHLED + f;
 const TYP_CZ = {habitus:'celá rostlina', vetev:'větévka', list:'list', 'list-lic':'líc listu',
   'list-rub':'rub listu', 'list-lic-rub':'líc a rub', kvet:'květ', plod:'plod',
   siska:'šiška', semeno:'semeno', kura:'borka', vetev:'větévka',
-  'vetev-lic':'líc větévky', 'vetev-rub':'rub větévky',
+  'vetev-lic':'líc větévky', 'vetev-rub':'rub větévky', pupen:'pupen',
   stanoviste:'stanoviště', vysadba:'výsadba', srovnani:'srovnání', poskozeni:'poškození',
   screenshot:'snímek obrazovky', mapa:'mapa rozšíření', kresba:'kresba', neurceno:'neurčeno'};
 
@@ -443,10 +443,19 @@ function syncMode(){
 document.getElementById('src').textContent = D.zdroj;
 document.getElementById('nadpis').textContent = D.nazev;
 
+/* fotografie, které nejsou z prezentace, uvádíme pod nabídkou */
+if (D.zdroje && D.zdroje.length){
+  const z = document.createElement('div');
+  z.className = 'hint';
+  z.style.marginTop = '10px';
+  z.textContent = 'Část fotografií pochází odjinud než z prezentace: ' + D.zdroje.join('; ') + '.';
+  document.getElementById('menu').appendChild(z);
+}
+
 /* nabídka „jaké fotografie" se staví z toho, co v okruhu opravdu je —
    u jehličnanů jsou to šišky a větévky, u keřů květy a plody */
 (function(){
-  const PORADI = ['list','vetev','siska','kvet','plod','semeno','kura','habitus'];
+  const PORADI = ['list','vetev','pupen','siska','kvet','plod','semeno','kura','habitus'];
   const jsou = new Set();
   D.taxony.forEach(t => t.obr.forEach(o => { if (o.q) jsou.add(o.t); }));
   [...jsou].forEach(k => { const i = k.indexOf('-'); if (i > 0) jsou.add(k.slice(0, i)); });

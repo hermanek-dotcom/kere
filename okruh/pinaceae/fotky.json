@@ -1,0 +1,2081 @@
+[
+ {
+  "soubor": "__klic-smrk_01.jpg",
+  "poradi": 1,
+  "snimek": 2,
+  "zdroj_v_pptx": "image1.jpeg",
+  "typ": "neurceno",
+  "priznaky": [],
+  "tyka_se": [
+   "__klic-smrk"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "__klic-smrk_02.jpg",
+  "poradi": 2,
+  "snimek": 2,
+  "zdroj_v_pptx": "image2.png",
+  "typ": "neurceno",
+  "priznaky": [],
+  "tyka_se": [
+   "__klic-smrk"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "__klic-smrk_03.jpg",
+  "poradi": 3,
+  "snimek": 2,
+  "zdroj_v_pptx": "image3.gif",
+  "typ": "neurceno",
+  "priznaky": [],
+  "tyka_se": [
+   "__klic-smrk"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "picea-abies_01.jpg",
+  "poradi": 4,
+  "snimek": 4,
+  "zdroj_v_pptx": "image4.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-abies"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-abies-inversa_01.jpg",
+  "poradi": 5,
+  "snimek": 5,
+  "zdroj_v_pptx": "image5.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-abies-inversa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-abies-virgata_01.jpg",
+  "poradi": 6,
+  "snimek": 5,
+  "zdroj_v_pptx": "image6.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-abies-virgata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-abies-nidiformis_01.jpg",
+  "poradi": 7,
+  "snimek": 6,
+  "zdroj_v_pptx": "image7.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-abies-nidiformis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-abies-rothenhaus_01.jpg",
+  "poradi": 8,
+  "snimek": 6,
+  "zdroj_v_pptx": "image8.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-abies-rothenhaus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-abies-remontii_01.jpg",
+  "poradi": 9,
+  "snimek": 7,
+  "zdroj_v_pptx": "image9.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-abies-remontii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-abies-rothenhaus_02.jpg",
+  "poradi": 10,
+  "snimek": 8,
+  "zdroj_v_pptx": "image10.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-abies-rothenhaus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-abies-rothenhaus_03.jpg",
+  "poradi": 11,
+  "snimek": 8,
+  "zdroj_v_pptx": "image11.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-abies-rothenhaus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-abies-barryi_01.jpg",
+  "poradi": 12,
+  "snimek": 9,
+  "zdroj_v_pptx": "image12.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-abies-barryi"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-omorika_01.jpg",
+  "poradi": 13,
+  "snimek": 10,
+  "zdroj_v_pptx": "image13.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-omorika"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-omorika_02.jpg",
+  "poradi": 14,
+  "snimek": 10,
+  "zdroj_v_pptx": "image14.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-omorika"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-omorika_03.jpg",
+  "poradi": 15,
+  "snimek": 10,
+  "zdroj_v_pptx": "image15.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-omorika"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-omorika_04.jpg",
+  "poradi": 16,
+  "snimek": 10,
+  "zdroj_v_pptx": "image16.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-omorika"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-omorika-nana_01.jpg",
+  "poradi": 17,
+  "snimek": 11,
+  "zdroj_v_pptx": "image17.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-omorika-nana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-omorika-nana_02.jpg",
+  "poradi": 18,
+  "snimek": 11,
+  "zdroj_v_pptx": "image18.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-omorika-nana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-glauca_01.jpg",
+  "poradi": 19,
+  "snimek": 12,
+  "zdroj_v_pptx": "image19.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-glauca"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-glauca_02.jpg",
+  "poradi": 20,
+  "snimek": 12,
+  "zdroj_v_pptx": "image20.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-glauca"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-glauca_03.jpg",
+  "poradi": 21,
+  "snimek": 12,
+  "zdroj_v_pptx": "image21.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-glauca"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-glauca-conica_01.jpg",
+  "poradi": 22,
+  "snimek": 13,
+  "zdroj_v_pptx": "image22.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-glauca-conica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-glauca-conica_02.jpg",
+  "poradi": 23,
+  "snimek": 13,
+  "zdroj_v_pptx": "image23.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-glauca-conica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-glauca-conica_03.jpg",
+  "poradi": 24,
+  "snimek": 14,
+  "zdroj_v_pptx": "image24.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-glauca-conica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-pungens_01.jpg",
+  "poradi": 25,
+  "snimek": 15,
+  "zdroj_v_pptx": "image25.jpeg",
+  "typ": "stanoviste",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-pungens"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-pungens_02.jpg",
+  "poradi": 26,
+  "snimek": 16,
+  "zdroj_v_pptx": "image26.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-pungens"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-pungens_03.jpg",
+  "poradi": 27,
+  "snimek": 16,
+  "zdroj_v_pptx": "image27.jpeg",
+  "typ": "srovnani",
+  "priznaky": [
+   "nazev"
+  ],
+  "tyka_se": [
+   "picea-pungens"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "picea-pungens_04.jpg",
+  "poradi": 28,
+  "snimek": 16,
+  "zdroj_v_pptx": "image28.jpeg",
+  "typ": "pupen",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-pungens"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-pungens_05.jpg",
+  "poradi": 29,
+  "snimek": 16,
+  "zdroj_v_pptx": "image29.jpeg",
+  "typ": "srovnani",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-pungens"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-pungens_06.jpg",
+  "poradi": 30,
+  "snimek": 17,
+  "zdroj_v_pptx": "image30.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-pungens"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-pungens_07.jpg",
+  "poradi": 31,
+  "snimek": 17,
+  "zdroj_v_pptx": "image31.jpeg",
+  "typ": "vysadba",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-pungens"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-pungens_08.jpg",
+  "poradi": 32,
+  "snimek": 17,
+  "zdroj_v_pptx": "image32.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-pungens"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "picea-pungens_09.jpg",
+  "poradi": 33,
+  "snimek": 17,
+  "zdroj_v_pptx": "image33.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "picea-pungens"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-alba_01.jpg",
+  "poradi": 34,
+  "snimek": 19,
+  "zdroj_v_pptx": "image34.jpeg",
+  "typ": "vetev-lic",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-alba"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-alba_02.jpg",
+  "poradi": 35,
+  "snimek": 19,
+  "zdroj_v_pptx": "image35.jpeg",
+  "typ": "vetev-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-alba"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-alba_03.jpg",
+  "poradi": 36,
+  "snimek": 19,
+  "zdroj_v_pptx": "image36.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-alba"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-alba_04.jpg",
+  "poradi": 37,
+  "snimek": 19,
+  "zdroj_v_pptx": "image37.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-alba"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-nordmanniana_01.jpg",
+  "poradi": 38,
+  "snimek": 20,
+  "zdroj_v_pptx": "image38.jpeg",
+  "typ": "vetev-lic",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-nordmanniana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-nordmanniana_02.jpg",
+  "poradi": 39,
+  "snimek": 20,
+  "zdroj_v_pptx": "image39.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-nordmanniana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-nordmanniana_03.jpg",
+  "poradi": 40,
+  "snimek": 20,
+  "zdroj_v_pptx": "image40.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-nordmanniana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-grandis_01.jpg",
+  "poradi": 41,
+  "snimek": 21,
+  "zdroj_v_pptx": "image41.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-grandis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-grandis_02.jpg",
+  "poradi": 42,
+  "snimek": 21,
+  "zdroj_v_pptx": "image42.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-grandis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-grandis_03.jpg",
+  "poradi": 43,
+  "snimek": 21,
+  "zdroj_v_pptx": "image43.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-grandis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-grandis_04.jpg",
+  "poradi": 44,
+  "snimek": 21,
+  "zdroj_v_pptx": "image44.jpeg",
+  "typ": "vetev-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-grandis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-grandis_05.jpg",
+  "poradi": 45,
+  "snimek": 21,
+  "zdroj_v_pptx": "image45.jpeg",
+  "typ": "kura",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-grandis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-cephalonica_01.jpg",
+  "poradi": 46,
+  "snimek": 22,
+  "zdroj_v_pptx": "image46.jpeg",
+  "typ": "vetev-lic",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-cephalonica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-cephalonica_02.jpg",
+  "poradi": 47,
+  "snimek": 22,
+  "zdroj_v_pptx": "image47.jpeg",
+  "typ": "vetev-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-cephalonica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-cephalonica_03.jpg",
+  "poradi": 48,
+  "snimek": 22,
+  "zdroj_v_pptx": "image48.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-cephalonica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-veitchii_01.jpg",
+  "poradi": 49,
+  "snimek": 23,
+  "zdroj_v_pptx": "image49.jpeg",
+  "typ": "vetev-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-veitchii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-veitchii_02.jpg",
+  "poradi": 50,
+  "snimek": 23,
+  "zdroj_v_pptx": "image50.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-veitchii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-veitchii_03.jpg",
+  "poradi": 51,
+  "snimek": 24,
+  "zdroj_v_pptx": "image51.jpeg",
+  "typ": "kura",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-veitchii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-veitchii_04.jpg",
+  "poradi": 52,
+  "snimek": 24,
+  "zdroj_v_pptx": "image52.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-veitchii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-veitchii_05.jpg",
+  "poradi": 53,
+  "snimek": 24,
+  "zdroj_v_pptx": "image53.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-veitchii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-koreana_01.jpg",
+  "poradi": 54,
+  "snimek": 25,
+  "zdroj_v_pptx": "image54.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-koreana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-koreana_02.jpg",
+  "poradi": 55,
+  "snimek": 25,
+  "zdroj_v_pptx": "image55.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-koreana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-koreana_03.jpg",
+  "poradi": 56,
+  "snimek": 26,
+  "zdroj_v_pptx": "image56.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-koreana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-concolor_01.jpg",
+  "poradi": 57,
+  "snimek": 27,
+  "zdroj_v_pptx": "image57.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-concolor"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "abies-concolor_02.jpg",
+  "poradi": 58,
+  "snimek": 27,
+  "zdroj_v_pptx": "image58.jpeg",
+  "typ": "pupen",
+  "priznaky": [],
+  "tyka_se": [
+   "abies-concolor"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "__stitek-pupek_01.jpg",
+  "poradi": 59,
+  "snimek": 29,
+  "zdroj_v_pptx": "image59.jpeg",
+  "typ": "neurceno",
+  "priznaky": [],
+  "tyka_se": [
+   "__stitek-pupek"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "__stitek-pupek_02.jpg",
+  "poradi": 60,
+  "snimek": 29,
+  "zdroj_v_pptx": "image60.jpeg",
+  "typ": "neurceno",
+  "priznaky": [],
+  "tyka_se": [
+   "__stitek-pupek"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "pinus-sylvestris_01.jpg",
+  "poradi": 61,
+  "snimek": 31,
+  "zdroj_v_pptx": "image61.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-sylvestris"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-sylvestris_02.jpg",
+  "poradi": 62,
+  "snimek": 31,
+  "zdroj_v_pptx": "image62.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-sylvestris"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-sylvestris-watereri_01.jpg",
+  "poradi": 63,
+  "snimek": 32,
+  "zdroj_v_pptx": "image63.jpeg",
+  "typ": "vysadba",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-sylvestris-watereri"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-sylvestris-watereri_02.jpg",
+  "poradi": 64,
+  "snimek": 32,
+  "zdroj_v_pptx": "image64.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-sylvestris-watereri"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-sylvestris-fastigiata_01.jpg",
+  "poradi": 65,
+  "snimek": 33,
+  "zdroj_v_pptx": "image65.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-sylvestris-fastigiata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-mugo_01.jpg",
+  "poradi": 66,
+  "snimek": 34,
+  "zdroj_v_pptx": "image66.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-mugo"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-mugo_02.jpg",
+  "poradi": 67,
+  "snimek": 34,
+  "zdroj_v_pptx": "image67.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-mugo"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-mugo_03.jpg",
+  "poradi": 68,
+  "snimek": 34,
+  "zdroj_v_pptx": "image68.jpeg",
+  "typ": "stanoviste",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-mugo"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-mugo-wintergold_01.jpg",
+  "poradi": 69,
+  "snimek": 35,
+  "zdroj_v_pptx": "image69.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-mugo-wintergold"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-uncinata_01.jpg",
+  "poradi": 70,
+  "snimek": 36,
+  "zdroj_v_pptx": "image70.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-uncinata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-uncinata_02.jpg",
+  "poradi": 71,
+  "snimek": 36,
+  "zdroj_v_pptx": "image71.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-uncinata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-uncinata_03.jpg",
+  "poradi": 72,
+  "snimek": 36,
+  "zdroj_v_pptx": "image72.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-uncinata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-nigra_01.jpg",
+  "poradi": 73,
+  "snimek": 37,
+  "zdroj_v_pptx": "image59.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-nigra"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-nigra_02.jpg",
+  "poradi": 74,
+  "snimek": 37,
+  "zdroj_v_pptx": "image73.jpeg",
+  "typ": "pupen",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-nigra"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-nigra_03.jpg",
+  "poradi": 75,
+  "snimek": 37,
+  "zdroj_v_pptx": "image74.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-nigra"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-nigra_04.jpg",
+  "poradi": 76,
+  "snimek": 38,
+  "zdroj_v_pptx": "image75.png",
+  "typ": "mapa",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-nigra"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "pinus-nigra_05.jpg",
+  "poradi": 77,
+  "snimek": 39,
+  "zdroj_v_pptx": "image76.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-nigra"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-nigra_06.jpg",
+  "poradi": 78,
+  "snimek": 39,
+  "zdroj_v_pptx": "image77.jpeg",
+  "typ": "stanoviste",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-nigra"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-nigra_07.jpg",
+  "poradi": 79,
+  "snimek": 39,
+  "zdroj_v_pptx": "image78.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-nigra"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-heldreichii_01.jpg",
+  "poradi": 80,
+  "snimek": 40,
+  "zdroj_v_pptx": "image79.jpeg",
+  "typ": "kura",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-heldreichii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-heldreichii_02.jpg",
+  "poradi": 81,
+  "snimek": 40,
+  "zdroj_v_pptx": "image80.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-heldreichii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-heldreichii_03.jpg",
+  "poradi": 82,
+  "snimek": 40,
+  "zdroj_v_pptx": "image81.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-heldreichii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-heldreichii_04.jpg",
+  "poradi": 83,
+  "snimek": 40,
+  "zdroj_v_pptx": "image82.gif",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-heldreichii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-heldreichii-smidtii_01.jpg",
+  "poradi": 84,
+  "snimek": 41,
+  "zdroj_v_pptx": "image83.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-heldreichii-smidtii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-jeffreyi_01.jpg",
+  "poradi": 85,
+  "snimek": 42,
+  "zdroj_v_pptx": "image84.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-jeffreyi"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-jeffreyi_02.jpg",
+  "poradi": 86,
+  "snimek": 42,
+  "zdroj_v_pptx": "image85.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-jeffreyi"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-jeffreyi_03.jpg",
+  "poradi": 87,
+  "snimek": 42,
+  "zdroj_v_pptx": "image86.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-jeffreyi"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-jeffreyi_04.jpg",
+  "poradi": 88,
+  "snimek": 42,
+  "zdroj_v_pptx": "image87.jpeg",
+  "typ": "kura",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-jeffreyi"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-jeffreyi_05.jpg",
+  "poradi": 89,
+  "snimek": 43,
+  "zdroj_v_pptx": "image88.jpeg",
+  "typ": "kura",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-jeffreyi"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-jeffreyi_06.jpg",
+  "poradi": 90,
+  "snimek": 43,
+  "zdroj_v_pptx": "image89.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-jeffreyi"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-jeffreyi_07.jpg",
+  "poradi": 91,
+  "snimek": 43,
+  "zdroj_v_pptx": "image90.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-jeffreyi"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-ponderosa_01.jpg",
+  "poradi": 92,
+  "snimek": 44,
+  "zdroj_v_pptx": "image91.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-ponderosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-ponderosa_02.jpg",
+  "poradi": 93,
+  "snimek": 44,
+  "zdroj_v_pptx": "image92.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-ponderosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-ponderosa_03.jpg",
+  "poradi": 94,
+  "snimek": 45,
+  "zdroj_v_pptx": "image93.jpeg",
+  "typ": "kura",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-ponderosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-ponderosa_04.jpg",
+  "poradi": 95,
+  "snimek": 45,
+  "zdroj_v_pptx": "image94.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-ponderosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-cembra_01.jpg",
+  "poradi": 96,
+  "snimek": 46,
+  "zdroj_v_pptx": "image95.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-cembra"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-cembra_02.jpg",
+  "poradi": 97,
+  "snimek": 46,
+  "zdroj_v_pptx": "image96.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-cembra"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-cembra_03.jpg",
+  "poradi": 98,
+  "snimek": 46,
+  "zdroj_v_pptx": "image97.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-cembra"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-strobus_01.jpg",
+  "poradi": 99,
+  "snimek": 47,
+  "zdroj_v_pptx": "image98.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-strobus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-strobus_02.jpg",
+  "poradi": 100,
+  "snimek": 47,
+  "zdroj_v_pptx": "image99.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-strobus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-strobus_03.jpg",
+  "poradi": 101,
+  "snimek": 47,
+  "zdroj_v_pptx": "image100.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-strobus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-wallichiana_01.jpg",
+  "poradi": 102,
+  "snimek": 48,
+  "zdroj_v_pptx": "image101.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-wallichiana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-wallichiana_02.jpg",
+  "poradi": 103,
+  "snimek": 48,
+  "zdroj_v_pptx": "image102.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-wallichiana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-wallichiana_03.jpg",
+  "poradi": 104,
+  "snimek": 48,
+  "zdroj_v_pptx": "image103.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-wallichiana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-schwerinii_01.jpg",
+  "poradi": 105,
+  "snimek": 49,
+  "zdroj_v_pptx": "image104.png",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-schwerinii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-aristata_01.jpg",
+  "poradi": 106,
+  "snimek": 50,
+  "zdroj_v_pptx": "image105.jpeg",
+  "typ": "stanoviste",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-aristata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-aristata_02.jpg",
+  "poradi": 107,
+  "snimek": 50,
+  "zdroj_v_pptx": "image106.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-aristata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-aristata_03.jpg",
+  "poradi": 108,
+  "snimek": 50,
+  "zdroj_v_pptx": "image107.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-aristata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pinus-aristata_04.jpg",
+  "poradi": 109,
+  "snimek": 50,
+  "zdroj_v_pptx": "image108.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "pinus-aristata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "tsuga-canadensis_01.jpg",
+  "poradi": 110,
+  "snimek": 52,
+  "zdroj_v_pptx": "image109.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "tsuga-canadensis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "tsuga-canadensis_02.jpg",
+  "poradi": 111,
+  "snimek": 52,
+  "zdroj_v_pptx": "image110.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "tsuga-canadensis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "tsuga-canadensis_03.jpg",
+  "poradi": 112,
+  "snimek": 52,
+  "zdroj_v_pptx": "image111.jpeg",
+  "typ": "vetev-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "tsuga-canadensis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pseudotsuga-menziesii_01.jpg",
+  "poradi": 113,
+  "snimek": 53,
+  "zdroj_v_pptx": "image112.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "pseudotsuga-menziesii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pseudotsuga-menziesii_02.jpg",
+  "poradi": 114,
+  "snimek": 53,
+  "zdroj_v_pptx": "image113.jpeg",
+  "typ": "srovnani",
+  "priznaky": [],
+  "tyka_se": [
+   "pseudotsuga-menziesii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pseudotsuga-menziesii_03.jpg",
+  "poradi": 115,
+  "snimek": 53,
+  "zdroj_v_pptx": "image114.jpeg",
+  "typ": "kura",
+  "priznaky": [],
+  "tyka_se": [
+   "pseudotsuga-menziesii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pseudotsuga-menziesii-glauca_01.jpg",
+  "poradi": 116,
+  "snimek": 54,
+  "zdroj_v_pptx": "image115.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "pseudotsuga-menziesii-glauca"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pseudotsuga-menziesii-glauca_02.jpg",
+  "poradi": 117,
+  "snimek": 54,
+  "zdroj_v_pptx": "image116.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "pseudotsuga-menziesii-glauca"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cedrus-libani_01.jpg",
+  "poradi": 118,
+  "snimek": 56,
+  "zdroj_v_pptx": "image117.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "cedrus-libani"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cedrus-libani_02.jpg",
+  "poradi": 119,
+  "snimek": 56,
+  "zdroj_v_pptx": "image118.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "cedrus-libani"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cedrus-libani_03.jpg",
+  "poradi": 120,
+  "snimek": 56,
+  "zdroj_v_pptx": "image119.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "cedrus-libani"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cedrus-atlantica_01.jpg",
+  "poradi": 121,
+  "snimek": 57,
+  "zdroj_v_pptx": "image120.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "cedrus-atlantica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cedrus-atlantica_02.jpg",
+  "poradi": 122,
+  "snimek": 57,
+  "zdroj_v_pptx": "image121.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "cedrus-atlantica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cedrus-atlantica_03.jpg",
+  "poradi": 123,
+  "snimek": 57,
+  "zdroj_v_pptx": "image122.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "cedrus-atlantica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "larix-decidua_01.jpg",
+  "poradi": 124,
+  "snimek": 58,
+  "zdroj_v_pptx": "image123.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "larix-decidua"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "larix-decidua_02.jpg",
+  "poradi": 125,
+  "snimek": 58,
+  "zdroj_v_pptx": "image124.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "larix-decidua"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "larix-decidua_03.jpg",
+  "poradi": 126,
+  "snimek": 58,
+  "zdroj_v_pptx": "image125.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "larix-decidua"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "larix-kaempferi_01.jpg",
+  "poradi": 127,
+  "snimek": 59,
+  "zdroj_v_pptx": "image126.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "larix-kaempferi"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "larix-kaempferi_02.jpg",
+  "poradi": 128,
+  "snimek": 59,
+  "zdroj_v_pptx": "image127.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "larix-kaempferi"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "larix-kaempferi_03.jpg",
+  "poradi": 129,
+  "snimek": 59,
+  "zdroj_v_pptx": "image128.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "larix-kaempferi"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "larix-kaempferi_04.jpg",
+  "poradi": 130,
+  "snimek": 60,
+  "zdroj_v_pptx": "image129.jpeg",
+  "typ": "stanoviste",
+  "priznaky": [],
+  "tyka_se": [
+   "larix-kaempferi"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pseudolarix-amabilis_01.jpg",
+  "poradi": 131,
+  "snimek": 61,
+  "zdroj_v_pptx": "image130.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "pseudolarix-amabilis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pseudolarix-amabilis_02.jpg",
+  "poradi": 132,
+  "snimek": 61,
+  "zdroj_v_pptx": "image131.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "pseudolarix-amabilis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "pseudolarix-amabilis_03.jpg",
+  "poradi": 133,
+  "snimek": 61,
+  "zdroj_v_pptx": "image132.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "pseudolarix-amabilis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "taxodium-distichum_01.jpg",
+  "poradi": 134,
+  "snimek": 62,
+  "zdroj_v_pptx": "image133.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "taxodium-distichum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "taxodium-distichum_02.jpg",
+  "poradi": 135,
+  "snimek": 62,
+  "zdroj_v_pptx": "image134.jpeg",
+  "typ": "pupen",
+  "priznaky": [],
+  "tyka_se": [
+   "taxodium-distichum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "taxodium-distichum_03.jpg",
+  "poradi": 136,
+  "snimek": 62,
+  "zdroj_v_pptx": "image135.jpeg",
+  "typ": "pupen",
+  "priznaky": [],
+  "tyka_se": [
+   "taxodium-distichum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "taxodium-distichum_04.jpg",
+  "poradi": 137,
+  "snimek": 62,
+  "zdroj_v_pptx": "image136.jpeg",
+  "typ": "srovnani",
+  "priznaky": [
+   "dvojice"
+  ],
+  "tyka_se": [
+   "taxodium-distichum",
+   "metasequoia-glyptostroboides"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "taxodium-distichum_05.jpg",
+  "poradi": 138,
+  "snimek": 62,
+  "zdroj_v_pptx": "image137.jpeg",
+  "typ": "srovnani",
+  "priznaky": [
+   "nazev",
+   "dvojice"
+  ],
+  "tyka_se": [
+   "taxodium-distichum",
+   "metasequoia-glyptostroboides"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "taxodium-distichum_06.jpg",
+  "poradi": 139,
+  "snimek": 63,
+  "zdroj_v_pptx": "image138.jpeg",
+  "typ": "stanoviste",
+  "priznaky": [],
+  "tyka_se": [
+   "taxodium-distichum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "taxodium-distichum_07.jpg",
+  "poradi": 140,
+  "snimek": 63,
+  "zdroj_v_pptx": "image139.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "taxodium-distichum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "taxodium-distichum_08.jpg",
+  "poradi": 141,
+  "snimek": 64,
+  "zdroj_v_pptx": "image140.jpeg",
+  "typ": "srovnani",
+  "priznaky": [
+   "nazev",
+   "dvojice"
+  ],
+  "tyka_se": [
+   "taxodium-distichum",
+   "metasequoia-glyptostroboides"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "metasequoia-glyptostroboides_01.jpg",
+  "poradi": 142,
+  "snimek": 64,
+  "zdroj_v_pptx": "image141.jpeg",
+  "typ": "vetev",
+  "priznaky": [
+   "overit"
+  ],
+  "tyka_se": [
+   "metasequoia-glyptostroboides"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "metasequoia-glyptostroboides_02.jpg",
+  "poradi": 143,
+  "snimek": 65,
+  "zdroj_v_pptx": "image142.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "metasequoia-glyptostroboides"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "metasequoia-glyptostroboides_03.jpg",
+  "poradi": 144,
+  "snimek": 65,
+  "zdroj_v_pptx": "image143.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "metasequoia-glyptostroboides"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "metasequoia-glyptostroboides_04.jpg",
+  "poradi": 145,
+  "snimek": 65,
+  "zdroj_v_pptx": "image144.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "metasequoia-glyptostroboides"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "metasequoia-glyptostroboides_05.jpg",
+  "poradi": 146,
+  "snimek": 66,
+  "zdroj_v_pptx": "image145.jpeg",
+  "typ": "kura",
+  "priznaky": [],
+  "tyka_se": [
+   "metasequoia-glyptostroboides"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "sequoiadendron-giganteum_01.jpg",
+  "poradi": 147,
+  "snimek": 67,
+  "zdroj_v_pptx": "image146.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "sequoiadendron-giganteum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "sequoiadendron-giganteum_02.jpg",
+  "poradi": 148,
+  "snimek": 67,
+  "zdroj_v_pptx": "image147.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "sequoiadendron-giganteum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "sequoiadendron-giganteum_03.jpg",
+  "poradi": 149,
+  "snimek": 67,
+  "zdroj_v_pptx": "image148.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "sequoiadendron-giganteum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cryptomeria-japonica_01.jpg",
+  "poradi": 150,
+  "snimek": 68,
+  "zdroj_v_pptx": "image149.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "cryptomeria-japonica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cryptomeria-japonica_02.jpg",
+  "poradi": 151,
+  "snimek": 68,
+  "zdroj_v_pptx": "image150.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "cryptomeria-japonica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cryptomeria-japonica_03.jpg",
+  "poradi": 152,
+  "snimek": 68,
+  "zdroj_v_pptx": "image151.jpeg",
+  "typ": "kura",
+  "priznaky": [],
+  "tyka_se": [
+   "cryptomeria-japonica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "sequoiadendron-giganteum_04.jpg",
+  "poradi": 153,
+  "snimek": 69,
+  "zdroj_v_pptx": "image152.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "sequoiadendron-giganteum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cryptomeria-japonica_04.jpg",
+  "poradi": 154,
+  "snimek": 69,
+  "zdroj_v_pptx": "image153.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "cryptomeria-japonica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "taxus-baccata_01.jpg",
+  "poradi": 155,
+  "snimek": 70,
+  "zdroj_v_pptx": "image154.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "taxus-baccata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "taxus-baccata_02.jpg",
+  "poradi": 156,
+  "snimek": 70,
+  "zdroj_v_pptx": "image155.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "taxus-baccata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "taxus-baccata_03.jpg",
+  "poradi": 157,
+  "snimek": 70,
+  "zdroj_v_pptx": "image156.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "taxus-baccata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "taxus-baccata_04.jpg",
+  "poradi": 158,
+  "snimek": 70,
+  "zdroj_v_pptx": "image157.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "taxus-baccata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "taxus-baccata-adpressa_01.jpg",
+  "poradi": 159,
+  "snimek": 71,
+  "zdroj_v_pptx": "image158.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "taxus-baccata-adpressa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "taxus-baccata-adpressa-aurea_01.jpg",
+  "poradi": 160,
+  "snimek": 71,
+  "zdroj_v_pptx": "image159.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "taxus-baccata-adpressa-aurea"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "taxus-baccata-fastigiata_01.jpg",
+  "poradi": 161,
+  "snimek": 72,
+  "zdroj_v_pptx": "image160.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "taxus-baccata-fastigiata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "taxus-baccata-fastigiata_02.jpg",
+  "poradi": 162,
+  "snimek": 72,
+  "zdroj_v_pptx": "image161.jpeg",
+  "typ": "vysadba",
+  "priznaky": [],
+  "tyka_se": [
+   "taxus-baccata-fastigiata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "taxus-cuspidata_01.jpg",
+  "poradi": 163,
+  "snimek": 73,
+  "zdroj_v_pptx": "image162.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "taxus-cuspidata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "taxus-cuspidata_02.jpg",
+  "poradi": 164,
+  "snimek": 73,
+  "zdroj_v_pptx": "image163.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "taxus-cuspidata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "taxus-cuspidata_03.jpg",
+  "poradi": 165,
+  "snimek": 73,
+  "zdroj_v_pptx": "image164.jpeg",
+  "typ": "pupen",
+  "priznaky": [],
+  "tyka_se": [
+   "taxus-cuspidata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "taxus-cuspidata_04.jpg",
+  "poradi": 166,
+  "snimek": 74,
+  "zdroj_v_pptx": "image165.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "taxus-cuspidata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "taxus-cuspidata_05.jpg",
+  "poradi": 167,
+  "snimek": 75,
+  "zdroj_v_pptx": "image166.png",
+  "typ": "vetev-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "taxus-cuspidata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "taxus-baccata_05.jpg",
+  "poradi": 168,
+  "snimek": 75,
+  "zdroj_v_pptx": "image167.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "taxus-baccata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "__zdroje_01.jpg",
+  "poradi": 169,
+  "snimek": 76,
+  "zdroj_v_pptx": "image168.jpeg",
+  "typ": "neurceno",
+  "priznaky": [],
+  "tyka_se": [
+   "__zdroje"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "__zdroje_02.jpg",
+  "poradi": 170,
+  "snimek": 76,
+  "zdroj_v_pptx": "image169.jpeg",
+  "typ": "neurceno",
+  "priznaky": [],
+  "tyka_se": [
+   "__zdroje"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "__zdroje_03.jpg",
+  "poradi": 171,
+  "snimek": 76,
+  "zdroj_v_pptx": "image170.jpeg",
+  "typ": "neurceno",
+  "priznaky": [],
+  "tyka_se": [
+   "__zdroje"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "__zdroje-2_01.jpg",
+  "poradi": 172,
+  "snimek": 77,
+  "zdroj_v_pptx": "image171.jpeg",
+  "typ": "neurceno",
+  "priznaky": [],
+  "tyka_se": [
+   "__zdroje-2"
+  ],
+  "pro_kviz": false
+ }
+]

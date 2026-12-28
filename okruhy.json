@@ -11,8 +11,8 @@
   "id": "opadave-kere-plody-liany",
   "nazev": "Opadavé keře s ozdobnými plody a liány",
   "popis": "Dřišťály, skalníky, brsleny, pámelníky, škumpy a popínavé dřeviny.",
-  "taxonu": 66,
-  "fotek": 149,
+  "taxonu": 67,
+  "fotek": 157,
   "poradi": 2
  },
  {
@@ -30,5 +30,13 @@
   "taxonu": 45,
   "fotek": 135,
   "poradi": 4
+ },
+ {
+  "id": "pinaceae",
+  "nazev": "Jehličnany — Pinaceae, Taxodiaceae, Taxaceae",
+  "popis": "Smrky, jedle, borovice, modříny a cedry; k tomu tisovec, metasekvoje, sekvojovec, kryptomerie a tisy.",
+  "taxonu": 52,
+  "fotek": 163,
+  "poradi": 5
  }
 ]
