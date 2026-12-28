@@ -73,6 +73,14 @@ def zabal(okruh_id, hrana=700, kvalita=78):
     html = html.replace('<div class="zpet"><button class="ghost" id="jinyOkruh">← Jiný okruh</button></div>',
                         '<div class="zpet" hidden><button class="ghost" id="jinyOkruh"></button></div>')
 
+    # manifest, ikony a service worker patří jen na web — v jediném souboru
+    # nemají co načítat a přes file:// by jen hlásily chybu
+    for radek in ('<link rel="manifest" href="manifest.json">\n',
+                  '<link rel="apple-touch-icon" href="ikony/apple-touch-icon.png">\n',
+                  '<link rel="icon" href="ikony/favicon-32.png" sizes="32x32" type="image/png">\n'):
+        html = html.replace(radek, '')
+    html, _ = re.subn(r"/\* Service worker.*?\n\}\n", '', html, count=1, flags=re.S)
+
     os.makedirs(os.path.join(ROOT, 'offline'), exist_ok=True)
     cil = os.path.join(ROOT, 'offline', 'Dendrologie-%s.html' % okruh_id)
     io.open(cil, 'w', encoding='utf-8').write(html)

@@ -1,0 +1,20 @@
+{
+  "name": "Dendrologie — poznávání dřevin",
+  "short_name": "Dendrologie",
+  "description": "Procvičování poznávání dřevin podle fotografií a určování latinských jmen. Podklady pro zkoušku z předmětu DEN, ČZA Mělník.",
+  "lang": "cs",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "id": "/kere/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#12150f",
+  "theme_color": "#12150f",
+  "categories": ["education"],
+  "icons": [
+    { "src": "ikony/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "ikony/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "ikony/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
