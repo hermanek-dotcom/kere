@@ -22,5 +22,13 @@
   "taxonu": 33,
   "fotek": 87,
   "poradi": 3
+ },
+ {
+  "id": "cupressaceae",
+  "nazev": "Jehličnany — Cupressaceae",
+  "popis": "Jalovce, cypřišky, zeravy, zeravec, zeravinec, libocedr a mikrobiota.",
+  "taxonu": 45,
+  "fotek": 135,
+  "poradi": 4
  }
 ]

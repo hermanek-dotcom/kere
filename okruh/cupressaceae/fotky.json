@@ -1,0 +1,1646 @@
+[
+ {
+  "soubor": "juniperus-communis_01.jpg",
+  "poradi": 1,
+  "snimek": 3,
+  "zdroj_v_pptx": "image1.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-communis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-communis_02.jpg",
+  "poradi": 2,
+  "snimek": 3,
+  "zdroj_v_pptx": "image2.jpeg",
+  "typ": "stanoviste",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-communis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-communis-repanda_01.jpg",
+  "poradi": 3,
+  "snimek": 4,
+  "zdroj_v_pptx": "image3.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-communis-repanda"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-communis-compressa_01.jpg",
+  "poradi": 4,
+  "snimek": 4,
+  "zdroj_v_pptx": "image4.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-communis-compressa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-communis-hybernica_01.jpg",
+  "poradi": 5,
+  "snimek": 4,
+  "zdroj_v_pptx": "image5.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-communis-hybernica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-sabina_01.jpg",
+  "poradi": 6,
+  "snimek": 5,
+  "zdroj_v_pptx": "image6.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-sabina"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-sabina_02.jpg",
+  "poradi": 7,
+  "snimek": 5,
+  "zdroj_v_pptx": "image7.png",
+  "typ": "stanoviste",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-sabina"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-sabina_03.jpg",
+  "poradi": 8,
+  "snimek": 5,
+  "zdroj_v_pptx": "image8.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-sabina"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-sabina_04.jpg",
+  "poradi": 9,
+  "snimek": 6,
+  "zdroj_v_pptx": "image9.png",
+  "typ": "srovnani",
+  "priznaky": [
+   "kresba"
+  ],
+  "tyka_se": [
+   "juniperus-sabina"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "juniperus-sabina-aureovariegata_01.jpg",
+  "poradi": 10,
+  "snimek": 7,
+  "zdroj_v_pptx": "image10.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-sabina-aureovariegata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-chinensis_01.jpg",
+  "poradi": 11,
+  "snimek": 8,
+  "zdroj_v_pptx": "image11.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-chinensis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-chinensis_02.jpg",
+  "poradi": 12,
+  "snimek": 8,
+  "zdroj_v_pptx": "image12.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-chinensis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-chinensis_03.jpg",
+  "poradi": 13,
+  "snimek": 8,
+  "zdroj_v_pptx": "image13.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-chinensis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-chinensis_04.jpg",
+  "poradi": 14,
+  "snimek": 8,
+  "zdroj_v_pptx": "image14.jpeg",
+  "typ": "kura",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-chinensis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-chinensis_05.jpg",
+  "poradi": 15,
+  "snimek": 9,
+  "zdroj_v_pptx": "image15.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-chinensis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-chinensis_06.jpg",
+  "poradi": 16,
+  "snimek": 9,
+  "zdroj_v_pptx": "image16.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-chinensis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-chinensis-keteelerii_01.jpg",
+  "poradi": 17,
+  "snimek": 10,
+  "zdroj_v_pptx": "image17.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-chinensis-keteelerii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-chinensis-keteelerii_02.jpg",
+  "poradi": 18,
+  "snimek": 10,
+  "zdroj_v_pptx": "image18.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-chinensis-keteelerii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-chinensis-monarch_01.jpg",
+  "poradi": 19,
+  "snimek": 11,
+  "zdroj_v_pptx": "image19.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-chinensis-monarch"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-chinensis-monarch_02.jpg",
+  "poradi": 20,
+  "snimek": 11,
+  "zdroj_v_pptx": "image20.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-chinensis-monarch"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-chinensis-stricta-variegata_01.jpg",
+  "poradi": 21,
+  "snimek": 12,
+  "zdroj_v_pptx": "image21.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-chinensis-stricta-variegata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-pfitzeriana_01.jpg",
+  "poradi": 22,
+  "snimek": 13,
+  "zdroj_v_pptx": "image22.jpeg",
+  "typ": "srovnani",
+  "priznaky": [
+   "kresba"
+  ],
+  "tyka_se": [
+   "juniperus-pfitzeriana"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "juniperus-pfitzeriana_02.jpg",
+  "poradi": 23,
+  "snimek": 13,
+  "zdroj_v_pptx": "image23.png",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-pfitzeriana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-pfitzeriana_03.jpg",
+  "poradi": 24,
+  "snimek": 13,
+  "zdroj_v_pptx": "image24.png",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-pfitzeriana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-pfitzeriana_04.jpg",
+  "poradi": 25,
+  "snimek": 13,
+  "zdroj_v_pptx": "image25.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-pfitzeriana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-pfitzeriana-old-gold_01.jpg",
+  "poradi": 26,
+  "snimek": 14,
+  "zdroj_v_pptx": "image26.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-pfitzeriana-old-gold"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-pfitzeriana-hetzii_01.jpg",
+  "poradi": 27,
+  "snimek": 15,
+  "zdroj_v_pptx": "image27.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-pfitzeriana-hetzii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-pfitzeriana-hetzii_02.jpg",
+  "poradi": 28,
+  "snimek": 15,
+  "zdroj_v_pptx": "image28.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-pfitzeriana-hetzii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-pfitzeriana-hetzii_03.jpg",
+  "poradi": 29,
+  "snimek": 15,
+  "zdroj_v_pptx": "image29.jpeg",
+  "typ": "kura",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-pfitzeriana-hetzii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-pfitzeriana-hetzii_04.jpg",
+  "poradi": 30,
+  "snimek": 15,
+  "zdroj_v_pptx": "image30.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-pfitzeriana-hetzii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-pfitzeriana-hetzii_05.jpg",
+  "poradi": 31,
+  "snimek": 16,
+  "zdroj_v_pptx": "image31.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-pfitzeriana-hetzii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-pfitzeriana-hetzii_06.jpg",
+  "poradi": 32,
+  "snimek": 16,
+  "zdroj_v_pptx": "image32.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-pfitzeriana-hetzii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-pfitzeriana-hetzii_07.jpg",
+  "poradi": 33,
+  "snimek": 16,
+  "zdroj_v_pptx": "image33.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-pfitzeriana-hetzii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-virginiana_01.jpg",
+  "poradi": 34,
+  "snimek": 17,
+  "zdroj_v_pptx": "image34.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-virginiana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-virginiana_02.jpg",
+  "poradi": 35,
+  "snimek": 17,
+  "zdroj_v_pptx": "image35.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-virginiana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-virginiana_03.jpg",
+  "poradi": 36,
+  "snimek": 17,
+  "zdroj_v_pptx": "image36.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-virginiana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-virginiana_04.jpg",
+  "poradi": 37,
+  "snimek": 17,
+  "zdroj_v_pptx": "image37.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-virginiana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-virginiana_05.jpg",
+  "poradi": 38,
+  "snimek": 17,
+  "zdroj_v_pptx": "image38.jpeg",
+  "typ": "vetev",
+  "priznaky": [
+   "nazev"
+  ],
+  "tyka_se": [
+   "juniperus-virginiana"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "juniperus-virginiana-tripartita_01.jpg",
+  "poradi": 39,
+  "snimek": 18,
+  "zdroj_v_pptx": "image39.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-virginiana-tripartita"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-virginiana-tripartita_02.jpg",
+  "poradi": 40,
+  "snimek": 18,
+  "zdroj_v_pptx": "image40.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-virginiana-tripartita"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-virginiana-tripartita_03.jpg",
+  "poradi": 41,
+  "snimek": 18,
+  "zdroj_v_pptx": "image41.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-virginiana-tripartita"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-virginiana-grey-owl_01.jpg",
+  "poradi": 42,
+  "snimek": 19,
+  "zdroj_v_pptx": "image42.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-virginiana-grey-owl"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-virginiana-grey-owl_02.jpg",
+  "poradi": 43,
+  "snimek": 19,
+  "zdroj_v_pptx": "image43.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-virginiana-grey-owl"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-virginiana-grey-owl_03.jpg",
+  "poradi": 44,
+  "snimek": 19,
+  "zdroj_v_pptx": "image44.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-virginiana-grey-owl"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-virginiana-skyrocket_01.jpg",
+  "poradi": 45,
+  "snimek": 20,
+  "zdroj_v_pptx": "image45.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-virginiana-skyrocket"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-virginiana-skyrocket_02.jpg",
+  "poradi": 46,
+  "snimek": 20,
+  "zdroj_v_pptx": "image46.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-virginiana-skyrocket"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-scopulorum_01.jpg",
+  "poradi": 47,
+  "snimek": 21,
+  "zdroj_v_pptx": "image47.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-scopulorum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-scopulorum_02.jpg",
+  "poradi": 48,
+  "snimek": 21,
+  "zdroj_v_pptx": "image48.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-scopulorum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-scopulorum_03.jpg",
+  "poradi": 49,
+  "snimek": 21,
+  "zdroj_v_pptx": "image49.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-scopulorum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-scopulorum_04.jpg",
+  "poradi": 50,
+  "snimek": 22,
+  "zdroj_v_pptx": "image50.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-scopulorum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-scopulorum_05.jpg",
+  "poradi": 51,
+  "snimek": 22,
+  "zdroj_v_pptx": "image51.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-scopulorum"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-squamata_01.jpg",
+  "poradi": 52,
+  "snimek": 23,
+  "zdroj_v_pptx": "image52.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-squamata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-squamata_02.jpg",
+  "poradi": 53,
+  "snimek": 23,
+  "zdroj_v_pptx": "image53.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-squamata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-squamata_03.jpg",
+  "poradi": 54,
+  "snimek": 23,
+  "zdroj_v_pptx": "image54.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-squamata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-squamata-meyeri_01.jpg",
+  "poradi": 55,
+  "snimek": 24,
+  "zdroj_v_pptx": "image55.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-squamata-meyeri"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-squamata-meyeri_02.jpg",
+  "poradi": 56,
+  "snimek": 24,
+  "zdroj_v_pptx": "image56.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-squamata-meyeri"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-squamata-blue-star_01.jpg",
+  "poradi": 57,
+  "snimek": 25,
+  "zdroj_v_pptx": "image57.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-squamata-blue-star"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-squamata-blue-star_02.jpg",
+  "poradi": 58,
+  "snimek": 25,
+  "zdroj_v_pptx": "image58.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-squamata-blue-star"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-squamata-blue-carpet_01.jpg",
+  "poradi": 59,
+  "snimek": 26,
+  "zdroj_v_pptx": "image59.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-squamata-blue-carpet"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-squamata-blue-carpet_02.jpg",
+  "poradi": 60,
+  "snimek": 26,
+  "zdroj_v_pptx": "image60.png",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-squamata-blue-carpet"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-squamata-blue-carpet_03.jpg",
+  "poradi": 61,
+  "snimek": 26,
+  "zdroj_v_pptx": "image61.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-squamata-blue-carpet"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-horizontalis_01.jpg",
+  "poradi": 62,
+  "snimek": 27,
+  "zdroj_v_pptx": "image62.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-horizontalis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "juniperus-horizontalis-wiltonii_01.jpg",
+  "poradi": 63,
+  "snimek": 28,
+  "zdroj_v_pptx": "image63.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "juniperus-horizontalis-wiltonii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "microbiota-decussata_01.jpg",
+  "poradi": 64,
+  "snimek": 29,
+  "zdroj_v_pptx": "image64.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "microbiota-decussata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "microbiota-decussata_02.jpg",
+  "poradi": 65,
+  "snimek": 29,
+  "zdroj_v_pptx": "image65.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "microbiota-decussata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "microbiota-decussata_03.jpg",
+  "poradi": 66,
+  "snimek": 29,
+  "zdroj_v_pptx": "image66.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "microbiota-decussata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "microbiota-decussata_04.jpg",
+  "poradi": 67,
+  "snimek": 29,
+  "zdroj_v_pptx": "image67.jpeg",
+  "typ": "srovnani",
+  "priznaky": [
+   "kresba"
+  ],
+  "tyka_se": [
+   "microbiota-decussata"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "microbiota-decussata_05.jpg",
+  "poradi": 68,
+  "snimek": 29,
+  "zdroj_v_pptx": "image68.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "microbiota-decussata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "callitropsis-nootkatensis_01.jpg",
+  "poradi": 69,
+  "snimek": 30,
+  "zdroj_v_pptx": "image69.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "callitropsis-nootkatensis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "callitropsis-nootkatensis_02.jpg",
+  "poradi": 70,
+  "snimek": 30,
+  "zdroj_v_pptx": "image70.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "callitropsis-nootkatensis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "callitropsis-nootkatensis_03.jpg",
+  "poradi": 71,
+  "snimek": 30,
+  "zdroj_v_pptx": "image71.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "callitropsis-nootkatensis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cupressocyparis-leylandii_01.jpg",
+  "poradi": 72,
+  "snimek": 31,
+  "zdroj_v_pptx": "image72.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "cupressocyparis-leylandii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cupressocyparis-leylandii_02.jpg",
+  "poradi": 73,
+  "snimek": 31,
+  "zdroj_v_pptx": "image73.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "cupressocyparis-leylandii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cupressocyparis-leylandii_03.jpg",
+  "poradi": 74,
+  "snimek": 31,
+  "zdroj_v_pptx": "image74.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "cupressocyparis-leylandii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cupressocyparis-leylandii_04.jpg",
+  "poradi": 75,
+  "snimek": 31,
+  "zdroj_v_pptx": "image75.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "cupressocyparis-leylandii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "cupressocyparis-leylandii_05.jpg",
+  "poradi": 76,
+  "snimek": 31,
+  "zdroj_v_pptx": "image76.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "cupressocyparis-leylandii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "callitropsis-nootkatensis_04.jpg",
+  "poradi": 77,
+  "snimek": 32,
+  "zdroj_v_pptx": "image77.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "callitropsis-nootkatensis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "callitropsis-nootkatensis_05.jpg",
+  "poradi": 78,
+  "snimek": 32,
+  "zdroj_v_pptx": "image78.png",
+  "typ": "vetev",
+  "priznaky": [
+   "screenshot"
+  ],
+  "tyka_se": [
+   "callitropsis-nootkatensis"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "callitropsis-nootkatensis_06.jpg",
+  "poradi": 79,
+  "snimek": 32,
+  "zdroj_v_pptx": "image79.jpeg",
+  "typ": "srovnani",
+  "priznaky": [
+   "kresba"
+  ],
+  "tyka_se": [
+   "callitropsis-nootkatensis"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "chamaecyparis-lawsoniana_01.jpg",
+  "poradi": 80,
+  "snimek": 33,
+  "zdroj_v_pptx": "image80.jpeg",
+  "typ": "vetev-lic",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-lawsoniana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-lawsoniana_02.jpg",
+  "poradi": 81,
+  "snimek": 33,
+  "zdroj_v_pptx": "image81.jpeg",
+  "typ": "vetev-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-lawsoniana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-lawsoniana_03.jpg",
+  "poradi": 82,
+  "snimek": 33,
+  "zdroj_v_pptx": "image82.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-lawsoniana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-lawsoniana_04.jpg",
+  "poradi": 83,
+  "snimek": 33,
+  "zdroj_v_pptx": "image83.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-lawsoniana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-lawsoniana_05.jpg",
+  "poradi": 84,
+  "snimek": 33,
+  "zdroj_v_pptx": "image84.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-lawsoniana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-lawsoniana_06.jpg",
+  "poradi": 85,
+  "snimek": 33,
+  "zdroj_v_pptx": "image85.jpeg",
+  "typ": "kura",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-lawsoniana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-lawsoniana-alumii_01.jpg",
+  "poradi": 86,
+  "snimek": 34,
+  "zdroj_v_pptx": "image86.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-lawsoniana-alumii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-lawsoniana-alumii_02.jpg",
+  "poradi": 87,
+  "snimek": 34,
+  "zdroj_v_pptx": "image87.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-lawsoniana-alumii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-lawsoniana-alumii_03.jpg",
+  "poradi": 88,
+  "snimek": 35,
+  "zdroj_v_pptx": "image88.jpeg",
+  "typ": "srovnani",
+  "priznaky": [
+   "nazev"
+  ],
+  "tyka_se": [
+   "chamaecyparis-lawsoniana-alumii",
+   "chamaecyparis-lawsoniana"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "chamaecyparis-lawsoniana-ellwoodii_01.jpg",
+  "poradi": 89,
+  "snimek": 36,
+  "zdroj_v_pptx": "image89.png",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-lawsoniana-ellwoodii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-lawsoniana-ellwoodii_02.jpg",
+  "poradi": 90,
+  "snimek": 36,
+  "zdroj_v_pptx": "image90.png",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-lawsoniana-ellwoodii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-obtusa_01.jpg",
+  "poradi": 91,
+  "snimek": 37,
+  "zdroj_v_pptx": "image91.jpeg",
+  "typ": "vetev-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-obtusa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-obtusa_02.jpg",
+  "poradi": 92,
+  "snimek": 37,
+  "zdroj_v_pptx": "image92.jpeg",
+  "typ": "vetev-lic",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-obtusa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-obtusa_03.jpg",
+  "poradi": 93,
+  "snimek": 37,
+  "zdroj_v_pptx": "image93.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-obtusa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-obtusa_04.jpg",
+  "poradi": 94,
+  "snimek": 37,
+  "zdroj_v_pptx": "image94.jpeg",
+  "typ": "kura",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-obtusa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-obtusa_05.jpg",
+  "poradi": 95,
+  "snimek": 38,
+  "zdroj_v_pptx": "image95.jpeg",
+  "typ": "vysadba",
+  "priznaky": [
+   "nazev"
+  ],
+  "tyka_se": [
+   "chamaecyparis-obtusa"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "chamaecyparis-obtusa-nana-gracilis_01.jpg",
+  "poradi": 96,
+  "snimek": 39,
+  "zdroj_v_pptx": "image96.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-obtusa-nana-gracilis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-obtusa-nana-gracilis_02.jpg",
+  "poradi": 97,
+  "snimek": 39,
+  "zdroj_v_pptx": "image97.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-obtusa-nana-gracilis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-pisifera_01.jpg",
+  "poradi": 98,
+  "snimek": 40,
+  "zdroj_v_pptx": "image98.jpeg",
+  "typ": "vetev-lic",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-pisifera"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-pisifera_02.jpg",
+  "poradi": 99,
+  "snimek": 40,
+  "zdroj_v_pptx": "image99.jpeg",
+  "typ": "vetev-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-pisifera"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-pisifera_03.jpg",
+  "poradi": 100,
+  "snimek": 40,
+  "zdroj_v_pptx": "image100.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-pisifera"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-pisifera_04.jpg",
+  "poradi": 101,
+  "snimek": 40,
+  "zdroj_v_pptx": "image101.jpeg",
+  "typ": "kura",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-pisifera"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-pisifera-squarrosa_01.jpg",
+  "poradi": 102,
+  "snimek": 41,
+  "zdroj_v_pptx": "image102.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-pisifera-squarrosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-pisifera-squarrosa_02.jpg",
+  "poradi": 103,
+  "snimek": 41,
+  "zdroj_v_pptx": "image103.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-pisifera-squarrosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-pisifera-boulevard_01.jpg",
+  "poradi": 104,
+  "snimek": 42,
+  "zdroj_v_pptx": "image104.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-pisifera-boulevard"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-pisifera-squarrosa_03.jpg",
+  "poradi": 105,
+  "snimek": 42,
+  "zdroj_v_pptx": "image105.jpeg",
+  "typ": "srovnani",
+  "priznaky": [
+   "nazev"
+  ],
+  "tyka_se": [
+   "chamaecyparis-pisifera-squarrosa",
+   "chamaecyparis-pisifera-boulevard"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "chamaecyparis-pisifera-boulevard_02.jpg",
+  "poradi": 106,
+  "snimek": 42,
+  "zdroj_v_pptx": "image106.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-pisifera-boulevard"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-pisifera-plumosa_01.jpg",
+  "poradi": 107,
+  "snimek": 43,
+  "zdroj_v_pptx": "image107.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-pisifera-plumosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-pisifera-plumosa_02.jpg",
+  "poradi": 108,
+  "snimek": 43,
+  "zdroj_v_pptx": "image108.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-pisifera-plumosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "chamaecyparis-pisifera-filifera-aurea_01.jpg",
+  "poradi": 109,
+  "snimek": 44,
+  "zdroj_v_pptx": "image109.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "chamaecyparis-pisifera-filifera-aurea"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "platycladus-orientalis_01.jpg",
+  "poradi": 110,
+  "snimek": 45,
+  "zdroj_v_pptx": "image110.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "platycladus-orientalis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "platycladus-orientalis_02.jpg",
+  "poradi": 111,
+  "snimek": 45,
+  "zdroj_v_pptx": "image111.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "platycladus-orientalis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "platycladus-orientalis_03.jpg",
+  "poradi": 112,
+  "snimek": 46,
+  "zdroj_v_pptx": "image112.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "platycladus-orientalis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "platycladus-orientalis_04.jpg",
+  "poradi": 113,
+  "snimek": 46,
+  "zdroj_v_pptx": "image113.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "platycladus-orientalis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "thuja-occidentalis_01.jpg",
+  "poradi": 114,
+  "snimek": 47,
+  "zdroj_v_pptx": "image114.jpeg",
+  "typ": "vetev-lic",
+  "priznaky": [],
+  "tyka_se": [
+   "thuja-occidentalis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "thuja-occidentalis_02.jpg",
+  "poradi": 115,
+  "snimek": 47,
+  "zdroj_v_pptx": "image115.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "thuja-occidentalis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "thuja-occidentalis_03.jpg",
+  "poradi": 116,
+  "snimek": 47,
+  "zdroj_v_pptx": "image116.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "thuja-occidentalis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "thuja-occidentalis_04.jpg",
+  "poradi": 117,
+  "snimek": 47,
+  "zdroj_v_pptx": "image117.jpeg",
+  "typ": "vetev-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "thuja-occidentalis"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "thuja-occidentalis-smaragd_01.jpg",
+  "poradi": 118,
+  "snimek": 48,
+  "zdroj_v_pptx": "image118.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "thuja-occidentalis-smaragd"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "thuja-occidentalis-rheingold_01.jpg",
+  "poradi": 119,
+  "snimek": 49,
+  "zdroj_v_pptx": "image119.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "thuja-occidentalis-rheingold"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "thuja-occidentalis-rheingold_02.jpg",
+  "poradi": 120,
+  "snimek": 49,
+  "zdroj_v_pptx": "image120.png",
+  "typ": "vetev",
+  "priznaky": [
+   "screenshot"
+  ],
+  "tyka_se": [
+   "thuja-occidentalis-rheingold"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "thuja-occidentalis-rheingold_03.jpg",
+  "poradi": 121,
+  "snimek": 49,
+  "zdroj_v_pptx": "image121.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "thuja-occidentalis-rheingold"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "thuja-occidentalis-ericoides_01.jpg",
+  "poradi": 122,
+  "snimek": 50,
+  "zdroj_v_pptx": "image122.png",
+  "typ": "habitus",
+  "priznaky": [
+   "screenshot"
+  ],
+  "tyka_se": [
+   "thuja-occidentalis-ericoides"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "thuja-occidentalis-ericoides_02.jpg",
+  "poradi": 123,
+  "snimek": 50,
+  "zdroj_v_pptx": "image123.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "thuja-occidentalis-ericoides"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "thuja-plicata_01.jpg",
+  "poradi": 124,
+  "snimek": 51,
+  "zdroj_v_pptx": "image124.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "thuja-plicata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "thuja-plicata_02.jpg",
+  "poradi": 125,
+  "snimek": 51,
+  "zdroj_v_pptx": "image125.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "thuja-plicata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "thuja-plicata_03.jpg",
+  "poradi": 126,
+  "snimek": 51,
+  "zdroj_v_pptx": "image126.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "thuja-plicata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "thujopsis-dolabrata_01.jpg",
+  "poradi": 127,
+  "snimek": 52,
+  "zdroj_v_pptx": "image127.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "thujopsis-dolabrata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "thujopsis-dolabrata_02.jpg",
+  "poradi": 128,
+  "snimek": 52,
+  "zdroj_v_pptx": "image128.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "thujopsis-dolabrata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "thujopsis-dolabrata_03.jpg",
+  "poradi": 129,
+  "snimek": 52,
+  "zdroj_v_pptx": "image129.jpeg",
+  "typ": "vetev-lic",
+  "priznaky": [],
+  "tyka_se": [
+   "thujopsis-dolabrata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "thujopsis-dolabrata_04.jpg",
+  "poradi": 130,
+  "snimek": 52,
+  "zdroj_v_pptx": "image130.jpeg",
+  "typ": "vetev-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "thujopsis-dolabrata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "thujopsis-dolabrata_05.jpg",
+  "poradi": 131,
+  "snimek": 52,
+  "zdroj_v_pptx": "image131.jpeg",
+  "typ": "kura",
+  "priznaky": [],
+  "tyka_se": [
+   "thujopsis-dolabrata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "calocedrus-decurrens_01.jpg",
+  "poradi": 132,
+  "snimek": 53,
+  "zdroj_v_pptx": "image132.jpeg",
+  "typ": "siska",
+  "priznaky": [],
+  "tyka_se": [
+   "calocedrus-decurrens"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "calocedrus-decurrens_02.jpg",
+  "poradi": 133,
+  "snimek": 53,
+  "zdroj_v_pptx": "image133.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "calocedrus-decurrens"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "calocedrus-decurrens_03.jpg",
+  "poradi": 134,
+  "snimek": 53,
+  "zdroj_v_pptx": "image134.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "calocedrus-decurrens"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "calocedrus-decurrens_04.jpg",
+  "poradi": 135,
+  "snimek": 53,
+  "zdroj_v_pptx": "image135.jpeg",
+  "typ": "semeno",
+  "priznaky": [],
+  "tyka_se": [
+   "calocedrus-decurrens"
+  ],
+  "pro_kviz": true
+ }
+]

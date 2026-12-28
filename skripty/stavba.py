@@ -26,6 +26,13 @@ NAHLED_HRANA, NAHLED_KVALITA = 320, 72
 # příznaky, které vyřazují snímek z otázek (ve zpětné vazbě se pořád ukáže)
 NEPOUZITELNE = {'nazev', 'screenshot', 'kresba', 'mapa', 'herbar', 'overit'}
 
+# typy, které aplikace umí pojmenovat (TYP_CZ v index.html); překlep se jinak
+# projeví až tím, že se fotka nedá filtrovat a popisek zůstane bez diakritiky
+ZNAME_TYPY = {'habitus', 'vetev', 'vetev-lic', 'vetev-rub', 'list', 'list-lic',
+              'list-rub', 'list-lic-rub', 'kvet', 'plod', 'siska', 'semeno',
+              'kura', 'stanoviste', 'vysadba', 'srovnani', 'poskozeni',
+              'screenshot', 'mapa', 'kresba', 'neurceno'}
+
 
 # ---------------------------------------------------------------- tabulky --
 def tsv(cesta, povinne=True):
@@ -212,6 +219,9 @@ def sestav(okruh_id):
     bez = [t['lat'] for t in taxony.values() if not any(o['q'] for o in t['obr'])]
     if bez:
         print('  bez použitelné fotografie: %s' % ', '.join(bez))
+    nezname = sorted({m['typ'] for m in manifest} - ZNAME_TYPY)
+    if nezname:
+        print('  POZOR: neznámý typ fotky (překlep?):', ', '.join(nezname))
     neurcene = [m['poradi'] for m in manifest if m['typ'] == 'neurceno']
     if neurcene:
         print('  fotek bez určeného typu (nebudou v otázkách): %d' % len(neurcene))

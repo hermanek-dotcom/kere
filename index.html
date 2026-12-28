@@ -308,6 +308,8 @@ const imgSrc = f => (window.IMGS && window.IMGS[f]) ? window.IMGS[f] : IMG + f;
 const nahledSrc = f => window.IMGS ? imgSrc(f) : NAHLED + f;
 const TYP_CZ = {habitus:'celá rostlina', vetev:'větévka', list:'list', 'list-lic':'líc listu',
   'list-rub':'rub listu', 'list-lic-rub':'líc a rub', kvet:'květ', plod:'plod',
+  siska:'šiška', semeno:'semeno', kura:'borka', vetev:'větévka',
+  'vetev-lic':'líc větévky', 'vetev-rub':'rub větévky',
   stanoviste:'stanoviště', vysadba:'výsadba', srovnani:'srovnání', poskozeni:'poškození',
   screenshot:'snímek obrazovky', mapa:'mapa rozšíření', kresba:'kresba', neurceno:'neurčeno'};
 
@@ -388,11 +390,13 @@ function lhuta(d){
 /* ---------- nastavení ---------- */
 const S = {mode:'foto', lang:'lat', opts:4, len:20, scope:'!dnes', imgType:'', kult:'pod'};
 
-/* kultivar -> mateřský druh (podle shody začátku latinského jména) */
+/* kultivar -> mateřský taxon (podle shody začátku latinského jména);
+   rodičem může být i hybrid, např. Juniperus × pfitzeriana 'Old Gold' */
 const rodic = {};
+const ZKOUSENE = new Set(['druh', 'hybrid']);
 D.taxony.forEach(t => {
-  if (t.uroven === 'druh') return;
-  const p = D.taxony.find(x => x.uroven === 'druh' && x.id !== t.id
+  if (ZKOUSENE.has(t.uroven)) return;
+  const p = D.taxony.find(x => ZKOUSENE.has(x.uroven) && x.id !== t.id
             && t.lat.indexOf(x.lat + ' ') === 0);
   if (p) rodic[t.id] = p.id;
 });
@@ -438,6 +442,19 @@ function syncMode(){
 }
 document.getElementById('src').textContent = D.zdroj;
 document.getElementById('nadpis').textContent = D.nazev;
+
+/* nabídka „jaké fotografie" se staví z toho, co v okruhu opravdu je —
+   u jehličnanů jsou to šišky a větévky, u keřů květy a plody */
+(function(){
+  const PORADI = ['list','vetev','siska','kvet','plod','semeno','kura','habitus'];
+  const jsou = new Set();
+  D.taxony.forEach(t => t.obr.forEach(o => { if (o.q) jsou.add(o.t); }));
+  [...jsou].forEach(k => { const i = k.indexOf('-'); if (i > 0) jsou.add(k.slice(0, i)); });
+  const sel = document.getElementById('imgType');
+  sel.innerHTML = '<option value="">všechny pohledy</option>'
+    + PORADI.filter(k => jsou.has(k))
+            .map(k => `<option value="${k}">jen ${TYP_CZ[k]}</option>`).join('');
+})();
 document.getElementById('jinyOkruh').addEventListener('click', () => {
   location.href = location.pathname;
 });
@@ -505,8 +522,7 @@ function fotky(t){
     zdroje = zdroje.concat(D.taxony.filter(x => rodic[x.id] === t.id));
   let o = [];
   zdroje.forEach(z => z.kvizObr.forEach(x => o.push({s:x.s, t:x.t, z:z.id})));
-  if (S.imgType === 'list') o = o.filter(x => x.t.startsWith('list'));
-  else if (S.imgType)       o = o.filter(x => x.t === S.imgType);
+  if (S.imgType) o = o.filter(x => x.t === S.imgType || x.t.indexOf(S.imgType + '-') === 0);
   return o;
 }
 
@@ -553,7 +569,7 @@ let Q = null, i = 0, skore = 0, chyby = [], casy = [], t0 = 0, cekaNaDalsi = fal
 function postav(){
   const pool = bazen();
   const ot = [];
-  let minuly = null;
+  let minuly = null, marne = 0;
   const pouzite = new Set();
   /* v dnešním opakování je kolo nejvýš tak dlouhé, kolik je položek k procvičení */
   const delka = S.scope === '!dnes' && S.mode !== 'souboj'
@@ -564,7 +580,7 @@ function postav(){
       const a = byId[zz.a], b = byId[zz.b];
       const spr = Math.random() < .5 ? a : b;
       const fs = fotkyAny(spr);
-      if (!fs.length){ k--; continue; }
+      if (!fs.length){ k--; if (++marne > 300) break; continue; }
       const o = pick(fs);
       ot.push({t:spr, obr:o, zdroj:o.z || spr.id, opts:shuffle([a,b]), rozdil:zz.rozdil});
       minuly = spr;
@@ -572,7 +588,7 @@ function postav(){
       const t = vazenyVyber(pool, minuly, pouzite); minuly = t; pouzite.add(t.id);
       if (S.mode === 'nazvy') ot.push({t, obr:null, zdroj:t.id, opts:nabidky(t, pool, S.opts)});
       else {
-        const fs = fotky(t); if (!fs.length){ k--; continue; }
+        const fs = fotky(t); if (!fs.length){ k--; if (++marne > 300) break; continue; }
         const o = pick(fs);
         ot.push({t, obr:o, zdroj:o.z || t.id, opts:nabidky(t, pool, S.opts)});
       }
