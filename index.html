@@ -831,7 +831,7 @@ function chyba(text){
 function zvladnuti(id){
   try {
     const s = JSON.parse(localStorage.getItem('kere-zvladnuti:' + id) || 'null');
-    return s && s.z ? s : null;
+    return s && s.z && s.hotovo ? s : null;   // pruh až když je co ukázat
   } catch(e){ return null; }
 }
 
