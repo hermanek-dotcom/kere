@@ -1,0 +1,1462 @@
+[
+ {
+  "soubor": "catalpa-ovata_01.jpg",
+  "poradi": 1,
+  "snimek": 2,
+  "zdroj_v_pptx": "image1.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "catalpa-ovata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "catalpa-ovata_02.jpg",
+  "poradi": 2,
+  "snimek": 2,
+  "zdroj_v_pptx": "image2.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "catalpa-ovata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "catalpa-ovata_03.jpg",
+  "poradi": 3,
+  "snimek": 2,
+  "zdroj_v_pptx": "image3.jpeg",
+  "typ": "kura",
+  "priznaky": [],
+  "tyka_se": [
+   "catalpa-ovata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "catalpa-speciosa_01.jpg",
+  "poradi": 4,
+  "snimek": 3,
+  "zdroj_v_pptx": "image4.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "catalpa-speciosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "catalpa-speciosa_02.jpg",
+  "poradi": 5,
+  "snimek": 3,
+  "zdroj_v_pptx": "image5.jpeg",
+  "typ": "list-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "catalpa-speciosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "catalpa-speciosa_03.jpg",
+  "poradi": 6,
+  "snimek": 3,
+  "zdroj_v_pptx": "image6.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "catalpa-speciosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "catalpa-speciosa_04.jpg",
+  "poradi": 7,
+  "snimek": 4,
+  "zdroj_v_pptx": "image7.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "catalpa-speciosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "catalpa-bignonioides_01.jpg",
+  "poradi": 8,
+  "snimek": 5,
+  "zdroj_v_pptx": "image8.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "catalpa-bignonioides"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "catalpa-bignonioides_02.jpg",
+  "poradi": 9,
+  "snimek": 5,
+  "zdroj_v_pptx": "image9.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "catalpa-bignonioides"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "catalpa-bignonioides_03.jpg",
+  "poradi": 10,
+  "snimek": 5,
+  "zdroj_v_pptx": "image10.jpeg",
+  "typ": "list-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "catalpa-bignonioides"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "catalpa-bignonioides_04.jpg",
+  "poradi": 11,
+  "snimek": 7,
+  "zdroj_v_pptx": "image11.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "catalpa-bignonioides"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "catalpa-bignonioides_05.jpg",
+  "poradi": 12,
+  "snimek": 8,
+  "zdroj_v_pptx": "image12.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "catalpa-bignonioides"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "catalpa-speciosa_05.jpg",
+  "poradi": 13,
+  "snimek": 9,
+  "zdroj_v_pptx": "image13.jpeg",
+  "typ": "kura",
+  "priznaky": [],
+  "tyka_se": [
+   "catalpa-speciosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "catalpa-speciosa_06.jpg",
+  "poradi": 14,
+  "snimek": 9,
+  "zdroj_v_pptx": "image14.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "catalpa-speciosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "catalpa-bignonioides_06.jpg",
+  "poradi": 15,
+  "snimek": 9,
+  "zdroj_v_pptx": "image15.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "catalpa-bignonioides"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "catalpa-speciosa_07.jpg",
+  "poradi": 16,
+  "snimek": 9,
+  "zdroj_v_pptx": "image16.jpeg",
+  "typ": "srovnani",
+  "priznaky": [
+   "overit"
+  ],
+  "tyka_se": [
+   "catalpa-speciosa"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "paulownia-tomentosa_01.jpg",
+  "poradi": 17,
+  "snimek": 10,
+  "zdroj_v_pptx": "image17.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "paulownia-tomentosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "paulownia-tomentosa_02.jpg",
+  "poradi": 18,
+  "snimek": 10,
+  "zdroj_v_pptx": "image18.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "paulownia-tomentosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "paulownia-tomentosa_03.jpg",
+  "poradi": 19,
+  "snimek": 10,
+  "zdroj_v_pptx": "image19.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "paulownia-tomentosa"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "fraxinus-excelsior_01.jpg",
+  "poradi": 20,
+  "snimek": 11,
+  "zdroj_v_pptx": "image20.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "fraxinus-excelsior"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "fraxinus-excelsior_02.jpg",
+  "poradi": 21,
+  "snimek": 11,
+  "zdroj_v_pptx": "image21.jpeg",
+  "typ": "pupen",
+  "priznaky": [],
+  "tyka_se": [
+   "fraxinus-excelsior"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "fraxinus-excelsior_03.jpg",
+  "poradi": 22,
+  "snimek": 11,
+  "zdroj_v_pptx": "image22.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "fraxinus-excelsior"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "fraxinus-excelsior_04.jpg",
+  "poradi": 23,
+  "snimek": 11,
+  "zdroj_v_pptx": "image23.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "fraxinus-excelsior"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "fraxinus-excelsior-pendula_01.jpg",
+  "poradi": 24,
+  "snimek": 12,
+  "zdroj_v_pptx": "image24.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "fraxinus-excelsior-pendula"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "fraxinus-excelsior-nana_01.jpg",
+  "poradi": 25,
+  "snimek": 12,
+  "zdroj_v_pptx": "image25.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "fraxinus-excelsior-nana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "fraxinus-angustifolia_01.jpg",
+  "poradi": 26,
+  "snimek": 13,
+  "zdroj_v_pptx": "image26.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "fraxinus-angustifolia"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "fraxinus-angustifolia_02.jpg",
+  "poradi": 27,
+  "snimek": 13,
+  "zdroj_v_pptx": "image27.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "fraxinus-angustifolia"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "fraxinus-angustifolia_03.jpg",
+  "poradi": 28,
+  "snimek": 13,
+  "zdroj_v_pptx": "image28.jpeg",
+  "typ": "pupen",
+  "priznaky": [],
+  "tyka_se": [
+   "fraxinus-angustifolia"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "fraxinus-angustifolia_04.jpg",
+  "poradi": 29,
+  "snimek": 13,
+  "zdroj_v_pptx": "image29.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "fraxinus-angustifolia"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "fraxinus-pennsylvanica_01.jpg",
+  "poradi": 30,
+  "snimek": 14,
+  "zdroj_v_pptx": "image30.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "fraxinus-pennsylvanica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "fraxinus-pennsylvanica_02.jpg",
+  "poradi": 31,
+  "snimek": 14,
+  "zdroj_v_pptx": "image31.jpeg",
+  "typ": "pupen",
+  "priznaky": [],
+  "tyka_se": [
+   "fraxinus-pennsylvanica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "fraxinus-ornus_01.jpg",
+  "poradi": 32,
+  "snimek": 15,
+  "zdroj_v_pptx": "image32.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "fraxinus-ornus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "fraxinus-ornus_02.jpg",
+  "poradi": 33,
+  "snimek": 15,
+  "zdroj_v_pptx": "image33.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "fraxinus-ornus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "fraxinus-ornus_03.jpg",
+  "poradi": 34,
+  "snimek": 15,
+  "zdroj_v_pptx": "image34.jpeg",
+  "typ": "kresba",
+  "priznaky": [],
+  "tyka_se": [
+   "fraxinus-ornus"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "morus-nigra_01.jpg",
+  "poradi": 35,
+  "snimek": 16,
+  "zdroj_v_pptx": "image35.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "morus-nigra"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "morus-nigra_02.jpg",
+  "poradi": 36,
+  "snimek": 16,
+  "zdroj_v_pptx": "image36.jpeg",
+  "typ": "pupen",
+  "priznaky": [],
+  "tyka_se": [
+   "morus-nigra"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "morus-nigra_03.jpg",
+  "poradi": 37,
+  "snimek": 16,
+  "zdroj_v_pptx": "image37.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "morus-nigra"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "morus-alba_01.jpg",
+  "poradi": 38,
+  "snimek": 17,
+  "zdroj_v_pptx": "image38.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "morus-alba"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "morus-alba_02.jpg",
+  "poradi": 39,
+  "snimek": 17,
+  "zdroj_v_pptx": "image39.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "morus-alba"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "morus-alba_03.jpg",
+  "poradi": 40,
+  "snimek": 17,
+  "zdroj_v_pptx": "image40.jpeg",
+  "typ": "pupen",
+  "priznaky": [],
+  "tyka_se": [
+   "morus-alba"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-subhirtella_01.jpg",
+  "poradi": 41,
+  "snimek": 18,
+  "zdroj_v_pptx": "image41.jpeg",
+  "typ": "kura",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-subhirtella"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-subhirtella_02.jpg",
+  "poradi": 42,
+  "snimek": 18,
+  "zdroj_v_pptx": "image42.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-subhirtella"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-subhirtella_03.jpg",
+  "poradi": 43,
+  "snimek": 18,
+  "zdroj_v_pptx": "image43.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-subhirtella"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-subhirtella_04.jpg",
+  "poradi": 44,
+  "snimek": 18,
+  "zdroj_v_pptx": "image44.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-subhirtella"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-subhirtella_05.jpg",
+  "poradi": 45,
+  "snimek": 18,
+  "zdroj_v_pptx": "image45.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-subhirtella"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-subhirtella_06.jpg",
+  "poradi": 46,
+  "snimek": 18,
+  "zdroj_v_pptx": "image46.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-subhirtella"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-subhirtella_07.jpg",
+  "poradi": 47,
+  "snimek": 19,
+  "zdroj_v_pptx": "image47.jpeg",
+  "typ": "srovnani",
+  "priznaky": [
+   "nazev",
+   "dvojice"
+  ],
+  "tyka_se": [
+   "prunus-subhirtella"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "prunus-serrulata_01.jpg",
+  "poradi": 48,
+  "snimek": 20,
+  "zdroj_v_pptx": "image48.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-serrulata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-serrulata-kanzan_01.jpg",
+  "poradi": 49,
+  "snimek": 20,
+  "zdroj_v_pptx": "image49.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-serrulata-kanzan"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-serrulata-kanzan_02.jpg",
+  "poradi": 50,
+  "snimek": 20,
+  "zdroj_v_pptx": "image50.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-serrulata-kanzan"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-serrulata-kiku_01.jpg",
+  "poradi": 51,
+  "snimek": 21,
+  "zdroj_v_pptx": "image51.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-serrulata-kiku"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-serrulata-kiku_02.jpg",
+  "poradi": 52,
+  "snimek": 21,
+  "zdroj_v_pptx": "image52.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-serrulata-kiku"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-serrulata_02.jpg",
+  "poradi": 53,
+  "snimek": 22,
+  "zdroj_v_pptx": "image53.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-serrulata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-serrulata-amanogava_01.jpg",
+  "poradi": 54,
+  "snimek": 22,
+  "zdroj_v_pptx": "image54.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-serrulata-amanogava"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-serrulata-amanogava_02.jpg",
+  "poradi": 55,
+  "snimek": 22,
+  "zdroj_v_pptx": "image55.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-serrulata-amanogava"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-cerasifera_01.jpg",
+  "poradi": 56,
+  "snimek": 23,
+  "zdroj_v_pptx": "image56.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-cerasifera"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-cerasifera_02.jpg",
+  "poradi": 57,
+  "snimek": 23,
+  "zdroj_v_pptx": "image57.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-cerasifera"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-cerasifera-atropurpurea_01.jpg",
+  "poradi": 58,
+  "snimek": 24,
+  "zdroj_v_pptx": "image58.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-cerasifera-atropurpurea"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-cerasifera-atropurpurea_02.jpg",
+  "poradi": 59,
+  "snimek": 24,
+  "zdroj_v_pptx": "image59.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-cerasifera-atropurpurea"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-avium_01.jpg",
+  "poradi": 60,
+  "snimek": 25,
+  "zdroj_v_pptx": "image60.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-avium"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-avium_02.jpg",
+  "poradi": 61,
+  "snimek": 25,
+  "zdroj_v_pptx": "image61.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-avium"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-avium_03.jpg",
+  "poradi": 62,
+  "snimek": 26,
+  "zdroj_v_pptx": "image62.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-avium"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-avium-plena_01.jpg",
+  "poradi": 63,
+  "snimek": 26,
+  "zdroj_v_pptx": "image63.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-avium-plena"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-cerasus_01.jpg",
+  "poradi": 64,
+  "snimek": 27,
+  "zdroj_v_pptx": "image64.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-cerasus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-cerasus_02.jpg",
+  "poradi": 65,
+  "snimek": 27,
+  "zdroj_v_pptx": "image65.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-cerasus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-padus_01.jpg",
+  "poradi": 66,
+  "snimek": 28,
+  "zdroj_v_pptx": "image66.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-padus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-padus_02.jpg",
+  "poradi": 67,
+  "snimek": 28,
+  "zdroj_v_pptx": "image67.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-padus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-serotina_01.jpg",
+  "poradi": 68,
+  "snimek": 29,
+  "zdroj_v_pptx": "image68.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-serotina"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-serotina_02.jpg",
+  "poradi": 69,
+  "snimek": 29,
+  "zdroj_v_pptx": "image69.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-serotina"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-virginiana_01.jpg",
+  "poradi": 70,
+  "snimek": 30,
+  "zdroj_v_pptx": "image70.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-virginiana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-virginiana_02.jpg",
+  "poradi": 71,
+  "snimek": 30,
+  "zdroj_v_pptx": "image71.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-virginiana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-virginiana_03.jpg",
+  "poradi": 72,
+  "snimek": 30,
+  "zdroj_v_pptx": "image72.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-virginiana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-amygdalus_01.jpg",
+  "poradi": 73,
+  "snimek": 31,
+  "zdroj_v_pptx": "image73.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-amygdalus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-amygdalus_02.jpg",
+  "poradi": 74,
+  "snimek": 31,
+  "zdroj_v_pptx": "image74.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-amygdalus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-amygdalus_03.jpg",
+  "poradi": 75,
+  "snimek": 31,
+  "zdroj_v_pptx": "image75.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-amygdalus"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-persica_01.jpg",
+  "poradi": 76,
+  "snimek": 32,
+  "zdroj_v_pptx": "image76.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-persica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-persica_02.jpg",
+  "poradi": 77,
+  "snimek": 32,
+  "zdroj_v_pptx": "image77.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-persica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-armeniaca_01.jpg",
+  "poradi": 78,
+  "snimek": 33,
+  "zdroj_v_pptx": "image78.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-armeniaca"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-armeniaca_02.jpg",
+  "poradi": 79,
+  "snimek": 33,
+  "zdroj_v_pptx": "image79.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-armeniaca"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-mahaleb_01.jpg",
+  "poradi": 80,
+  "snimek": 34,
+  "zdroj_v_pptx": "image80.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-mahaleb"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-mahaleb_02.jpg",
+  "poradi": 81,
+  "snimek": 34,
+  "zdroj_v_pptx": "image81.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-mahaleb"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-mahaleb_03.jpg",
+  "poradi": 82,
+  "snimek": 34,
+  "zdroj_v_pptx": "image82.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-mahaleb"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-domestica_01.jpg",
+  "poradi": 83,
+  "snimek": 35,
+  "zdroj_v_pptx": "image83.jpeg",
+  "typ": "list-rub",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-domestica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-domestica_02.jpg",
+  "poradi": 84,
+  "snimek": 35,
+  "zdroj_v_pptx": "image84.jpeg",
+  "typ": "list-lic",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-domestica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-domestica_03.jpg",
+  "poradi": 85,
+  "snimek": 35,
+  "zdroj_v_pptx": "image85.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-domestica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "prunus-domestica_04.jpg",
+  "poradi": 86,
+  "snimek": 35,
+  "zdroj_v_pptx": "image86.jpeg",
+  "typ": "pupen",
+  "priznaky": [],
+  "tyka_se": [
+   "prunus-domestica"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-baccata_01.jpg",
+  "poradi": 87,
+  "snimek": 36,
+  "zdroj_v_pptx": "image87.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-baccata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-baccata_02.jpg",
+  "poradi": 88,
+  "snimek": 36,
+  "zdroj_v_pptx": "image88.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-baccata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-baccata_03.jpg",
+  "poradi": 89,
+  "snimek": 37,
+  "zdroj_v_pptx": "image89.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-baccata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-baccata_04.jpg",
+  "poradi": 90,
+  "snimek": 37,
+  "zdroj_v_pptx": "image90.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-baccata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-baccata_05.jpg",
+  "poradi": 91,
+  "snimek": 37,
+  "zdroj_v_pptx": "image91.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-baccata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-toringo-sargentii_01.jpg",
+  "poradi": 92,
+  "snimek": 38,
+  "zdroj_v_pptx": "image92.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-toringo-sargentii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-toringo-sargentii_02.jpg",
+  "poradi": 93,
+  "snimek": 38,
+  "zdroj_v_pptx": "image93.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-toringo-sargentii"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-sylvestris_01.jpg",
+  "poradi": 94,
+  "snimek": 39,
+  "zdroj_v_pptx": "image94.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-sylvestris"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-sylvestris_02.jpg",
+  "poradi": 95,
+  "snimek": 39,
+  "zdroj_v_pptx": "image95.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-sylvestris"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-sylvestris_03.jpg",
+  "poradi": 96,
+  "snimek": 39,
+  "zdroj_v_pptx": "image96.jpeg",
+  "typ": "srovnani",
+  "priznaky": [
+   "nazev",
+   "dvojice"
+  ],
+  "tyka_se": [
+   "malus-sylvestris"
+  ],
+  "pro_kviz": false
+ },
+ {
+  "soubor": "malus-floribunda_01.jpg",
+  "poradi": 97,
+  "snimek": 40,
+  "zdroj_v_pptx": "image97.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-floribunda"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-floribunda_02.jpg",
+  "poradi": 98,
+  "snimek": 40,
+  "zdroj_v_pptx": "image98.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-floribunda"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-arnoldiana_01.jpg",
+  "poradi": 99,
+  "snimek": 41,
+  "zdroj_v_pptx": "image99.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-arnoldiana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-arnoldiana_02.jpg",
+  "poradi": 100,
+  "snimek": 41,
+  "zdroj_v_pptx": "image100.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-arnoldiana"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-van-eseltine_01.jpg",
+  "poradi": 101,
+  "snimek": 42,
+  "zdroj_v_pptx": "image101.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-van-eseltine"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-van-eseltine_02.jpg",
+  "poradi": 102,
+  "snimek": 42,
+  "zdroj_v_pptx": "image102.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-van-eseltine"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-sieversii-niedzwetzkaya_01.jpg",
+  "poradi": 103,
+  "snimek": 43,
+  "zdroj_v_pptx": "image103.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-sieversii-niedzwetzkaya"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-purpurea_01.jpg",
+  "poradi": 104,
+  "snimek": 44,
+  "zdroj_v_pptx": "image104.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-purpurea"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-purpurea_02.jpg",
+  "poradi": 105,
+  "snimek": 44,
+  "zdroj_v_pptx": "image105.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-purpurea"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-purpurea_03.jpg",
+  "poradi": 106,
+  "snimek": 44,
+  "zdroj_v_pptx": "image106.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-purpurea"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-moerlandsii-profusion_01.jpg",
+  "poradi": 107,
+  "snimek": 45,
+  "zdroj_v_pptx": "image107.jpeg",
+  "typ": "habitus",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-moerlandsii-profusion"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-moerlandsii-profusion_02.jpg",
+  "poradi": 108,
+  "snimek": 45,
+  "zdroj_v_pptx": "image108.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-moerlandsii-profusion"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-moerlandsii-profusion_03.jpg",
+  "poradi": 109,
+  "snimek": 45,
+  "zdroj_v_pptx": "image109.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-moerlandsii-profusion"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "malus-moerlandsii-profusion_04.jpg",
+  "poradi": 110,
+  "snimek": 45,
+  "zdroj_v_pptx": "image110.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "malus-moerlandsii-profusion"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "crataegus-monogyna_01.jpg",
+  "poradi": 111,
+  "snimek": 46,
+  "zdroj_v_pptx": "image111.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "crataegus-monogyna"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "crataegus-monogyna_02.jpg",
+  "poradi": 112,
+  "snimek": 46,
+  "zdroj_v_pptx": "image112.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "crataegus-monogyna"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "crataegus-laevigata_01.jpg",
+  "poradi": 113,
+  "snimek": 47,
+  "zdroj_v_pptx": "image113.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "crataegus-laevigata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "crataegus-laevigata_02.jpg",
+  "poradi": 114,
+  "snimek": 47,
+  "zdroj_v_pptx": "image114.jpeg",
+  "typ": "list",
+  "priznaky": [],
+  "tyka_se": [
+   "crataegus-laevigata"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "crataegus-laevigata-pauls-scarlet_01.jpg",
+  "poradi": 115,
+  "snimek": 48,
+  "zdroj_v_pptx": "image115.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "crataegus-laevigata-pauls-scarlet"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "crataegus-laevigata-roseo-plena_01.jpg",
+  "poradi": 116,
+  "snimek": 48,
+  "zdroj_v_pptx": "image116.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "crataegus-laevigata-roseo-plena"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "crataegus-laevigata-plena_01.jpg",
+  "poradi": 117,
+  "snimek": 49,
+  "zdroj_v_pptx": "image117.jpeg",
+  "typ": "kvet",
+  "priznaky": [],
+  "tyka_se": [
+   "crataegus-laevigata-plena"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "crataegus-crus-galli_01.jpg",
+  "poradi": 118,
+  "snimek": 50,
+  "zdroj_v_pptx": "image118.jpeg",
+  "typ": "vetev",
+  "priznaky": [],
+  "tyka_se": [
+   "crataegus-crus-galli"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "crataegus-crus-galli_02.jpg",
+  "poradi": 119,
+  "snimek": 50,
+  "zdroj_v_pptx": "image119.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "crataegus-crus-galli"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "crataegus-lavalleei_01.jpg",
+  "poradi": 120,
+  "snimek": 51,
+  "zdroj_v_pptx": "image120.jpeg",
+  "typ": "plod",
+  "priznaky": [],
+  "tyka_se": [
+   "crataegus-lavalleei"
+  ],
+  "pro_kviz": true
+ },
+ {
+  "soubor": "crataegus-lavalleei_02.jpg",
+  "poradi": 121,
+  "snimek": 51,
+  "zdroj_v_pptx": "image121.jpeg",
+  "typ": "vysadba",
+  "priznaky": [],
+  "tyka_se": [
+   "crataegus-lavalleei"
+  ],
+  "pro_kviz": true
+ }
+]

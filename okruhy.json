@@ -38,5 +38,37 @@
   "taxonu": 52,
   "fotek": 163,
   "poradi": 5
+ },
+ {
+  "id": "listnace-1",
+  "nazev": "Listnaté stromy 1 — katalpy, jasany a růžovité",
+  "popis": "Katalpy, pavlovnie, jasany, moruše a růžovité stromy: slivoně a třešně, jabloně a hlohy.",
+  "taxonu": 46,
+  "fotek": 121,
+  "poradi": 6
+ },
+ {
+  "id": "listnace-2",
+  "nazev": "Listnaté stromy 2 — topoly, vrby, lípy a ořešáky",
+  "popis": "Topoly a vrby měkkého luhu, olše, jírovce, lípy a ořešákovité stromy.",
+  "taxonu": 36,
+  "fotek": 102,
+  "poradi": 7
+ },
+ {
+  "id": "listnace-3",
+  "nazev": "Listnaté stromy 3 — duby, buky, habry a jilmy",
+  "popis": "Duby domácí i americké, kaštanovník, buky, habry, líska turecká, jilmy, břestovec a bobovité stromy.",
+  "taxonu": 39,
+  "fotek": 101,
+  "poradi": 8
+ },
+ {
+  "id": "listnace-4",
+  "nazev": "Listnaté stromy 4 — javory, břízy a jeřáby",
+  "popis": "Javory a jejich kultivary, svitel, liriodendron, šácholany, zmarličník, platan, břízy, jeřáby, korkovník a ambroň.",
+  "taxonu": 38,
+  "fotek": 100,
+  "poradi": 9
  }
 ]

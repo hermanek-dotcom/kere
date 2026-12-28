@@ -1,0 +1,36 @@
+a	b	rozdil
+quercus-robur	quercus-petraea	robur má list krátce řapíkatý s lalůčkatou bází a dlouze stopkaté číšky, petraea řapíkatý list a číšky přisedlé
+quercus-petraea	quercus-pubescens	pubescens má výhony i pupeny šedavě plstnaté a rub listu trvale plstnatý
+quercus-robur	quercus-pubescens	pubescens má rub čepele plstnatý i v zimním opadu
+quercus-cerris	quercus-frainetto	cerris má laloky tupě špičaté s osténkem a číšku se šídlovitými výrůstky, frainetto laloky chobotnaté
+quercus-petraea	quercus-cerris	cerris má kolem listových jizev vytrvávající šídlovité palisty
+quercus-rubra	quercus-coccinea	coccinea má čepel po obou stranách lesklou, zářezy „C“ a hlubokou číšku, rubra zářezy „U“ a mělký talířek
+quercus-rubra	quercus-palustris	palustris má čepel hlouběji dělenou s úzkými laloky a svěšené spodní větve
+quercus-coccinea	quercus-palustris	coccinea má na rubu v paždí žilek rezivou plsť a hlubokou číšku
+quercus-rubra	quercus-velutina	velutina má list kožovitý, letorost plstnatý a číšku s volnými šupinami
+quercus-coccinea	quercus-velutina	velutina má pupeny plstnaté a žalud z poloviny v číšce
+quercus-robur	quercus-robur-fastigiata	f. fastigiata má sloupovitý habitus se vzpřímenými větvemi
+quercus-robur	quercus-robur-concordia	'Concordia' má v první polovině vegetace zlatavě zelené listy
+quercus-robur	quercus-robur-atropurpurea	'Atropurpurea' si udrží tmavě purpurové olistění
+castanea-sativa	quercus-cerris	kaštanovník má čepel kopinatou, pilovitou, plod v ostnité číšce
+fagus-sylvatica	carpinus-betulus	buk má list celokrajný a pupeny dlouze vřetenovité, habr dvakrát pilovitý a pupeny zahnuté
+fagus-sylvatica	fagus-sylvatica-purpurea	f. purpurea má listy červené vysokou tvorbou anthokyanů
+fagus-sylvatica-dawyck	fagus-sylvatica-pendula	'Dawyck' je fastigiátní, f. pendula převislá
+fagus-sylvatica-aspleniifolia	fagus-sylvatica-rohanii	'Rohanii' kombinuje stříhaný list s červeným zbarvením
+fagus-sylvatica	fagus-sylvatica-aspleniifolia	'Aspleniifolia' má stříhanou zelenou čepel
+carpinus-betulus-columnaris	carpinus-betulus-fastigiata	oba klony nemají dominantní osu; 'Fastigiata' je spíše širší než vyšší
+carpinus-betulus	corylus-colurna	líska turecká má dlouhý řapík, korkové lišty na větvích a číšky hluboce rozdřípené
+ulmus-minor	ulmus-glabra	glabra má list téměř přisedlý a semeno uprostřed nažky, minor krátce řapíkatý a semeno u špičky
+ulmus-minor	ulmus-laevis	laevis má nažky dlouze stopkaté a obrvené a pupeny dvoubarevné
+ulmus-glabra	ulmus-laevis	laevis má hákovitě zahnuté zuby a nedělenou hlavní žilnatinu
+ulmus-minor	ulmus-hollandica-wredei	'Wredei' má zlatozelené olistění a válcovitou korunu
+ulmus-minor	celtis-occidentalis	břestovec má dvě průběžné postranní žilky od báze čepele a hnědou peckovici
+robinia-pseudoacacia-frisia	robinia-pseudoacacia-bessoniana	'Frisia' má zlatožluté olistění, 'Bessoniana' zelené a průběžný kmen
+robinia-pseudoacacia-umbraculifera	robinia-pseudoacacia-bessoniana	'Umbraculifera' je keřovitý roubovanec, nekvete a nemá trny
+robinia-pragensis	robinia-ambigua-bella-rosea	'Bella-Rosea' má sytěji růžové květy
+robinia-ambigua-bella-rosea	robinia-slavinii-hillieri	'Hillieri' má květy světlejší a menší vzrůst
+gymnocladus-dioicus	gleditsia-triacanthos	dřezovec má trnité větve a kmen a řemenovité lusky, nahovětvec je beztrnný s dřevnatým luskem
+gleditsia-triacanthos	gleditsia-triacanthos-inermis	'Inermis' je beztrnný kultivar
+gleditsia-triacanthos-inermis	gleditsia-triacanthos-sunburst	'Sunburst' má zlatavý list po celou vegetaci
+gleditsia-triacanthos	styphnolobium-japonicum	jerlín má zelené beztrnné letorosty a lusk zaškrcovaný, dužnatý
+styphnolobium-japonicum	robinia-pseudoacacia-bessoniana	jerlín kvete až v červenci krémově, trnovník v květnu bíle
